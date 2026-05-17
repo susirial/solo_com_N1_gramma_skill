@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-001",
+  "grammar": "とは限らない",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "high",
+  "meaning": "不一定……，未必……。",
+  "structure": "普通形+とは限らない",
+  "register": "书面/口语均可",
+  "usage_notes": "用于否定一般化判断，强调存在例外，不等于完全否定。",
+  "examples": [
+    {
+      "jp": "高い薬が必ずしも効くとは限らない。",
+      "zh": "贵的药未必一定有效。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "とは言えない",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+とは限らない”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「とは限らない」记成“不一定……，未必……”的场景。",
+  "tags": [
+    "high",
+    "judgment_condition",
+    "n1",
+    "spoken",
+    "written",
+    "判断",
+    "否定推量"
+  ]
+}

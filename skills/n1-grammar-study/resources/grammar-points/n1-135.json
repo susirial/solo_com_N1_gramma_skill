@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-135",
+  "grammar": "ないではすまない",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "不……就不行；不能不……。",
+  "structure": "Vない形+ないではすまない",
+  "register": "中性",
+  "usage_notes": "与「ずにはすまない」近义，现代口吻更自然。",
+  "examples": [
+    {
+      "jp": "ここで説明しないではすまない状況だ。",
+      "zh": "这是不说明一下就过不去的情况。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ずにはすまない",
+      "difference": "现代口吻更自然，语义与「ずにはすまない」接近。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Vない形+ないではすまない”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「ないではすまない」记成“不……就不行”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "variant",
+    "will_constraint",
+    "不得不"
+  ],
+  "variant_of": "n1-134",
+  "spelling_note": "现代口吻更自然，语义与「ずにはすまない」接近。"
+}

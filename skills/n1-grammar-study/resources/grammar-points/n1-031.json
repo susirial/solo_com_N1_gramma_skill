@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-031",
+  "grammar": "ならいざしらず",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "如果是……倒还罢了；若是……另当别论。",
+  "structure": "Nならいざしらず",
+  "register": "书面语",
+  "usage_notes": "前项是例外，后项则被判为不合适或难接受。",
+  "examples": [
+    {
+      "jp": "子どもならいざしらず、大人がそれでは困る。",
+      "zh": "如果是孩子也就罢了，大人那样可就麻烦了。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ならまだしも",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Nならいざしらず”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ならいざしらず」记成“如果是……倒还罢了”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "评价",
+    "限定"
+  ]
+}

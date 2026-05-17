@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-048",
+  "grammar": "に至るまで",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "直到……为止；甚至连……都……。",
+  "structure": "N+に至るまで",
+  "register": "书面语",
+  "usage_notes": "可表示范围延伸到末端，也可强调覆盖面广。",
+  "examples": [
+    {
+      "jp": "企画立案から宣伝に至るまで、彼女が一人で担当した。",
+      "zh": "从企划到宣传，她一个人全包了。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に至って",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に至るまで」记成“直到……为止”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "延伸",
+    "范围"
+  ]
+}

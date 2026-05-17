@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-094",
+  "grammar": "ものの",
+  "category": {
+    "key": "comparison_contrast",
+    "label": "比较・对照"
+  },
+  "priority": "high",
+  "meaning": "虽然……但是……。",
+  "structure": "普通形+ものの",
+  "register": "书面语",
+  "usage_notes": "承认事实成立，但后项说明实际并不理想。",
+  "examples": [
+    {
+      "jp": "準備はしたものの、想定外の質問にうまく答えられなかった。",
+      "zh": "虽然做了准备，但面对预料之外的问题还是没答好。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "と思いきや",
+      "difference": "同属比较・对照类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+ものの”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ものの」记成“虽然……但是……”的场景。",
+  "tags": [
+    "comparison_contrast",
+    "high",
+    "n1",
+    "written",
+    "让步"
+  ]
+}

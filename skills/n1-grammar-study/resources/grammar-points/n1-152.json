@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-152",
+  "grammar": "を前提に",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "medium",
+  "meaning": "以……为前提。",
+  "structure": "N+を前提に",
+  "register": "书面/商务常用",
+  "usage_notes": "强调某条件先被承认或确保，后项在此基础上展开。",
+  "examples": [
+    {
+      "jp": "安全の確保を前提に、実証実験を進める。",
+      "zh": "以确保安全为前提推进实证实验。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に即して",
+      "difference": "同属依据・场面・标准类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「を前提に」记成“以……为前提”的场景。",
+  "tags": [
+    "basis_context",
+    "medium",
+    "n1",
+    "written",
+    "前提",
+    "规划"
+  ]
+}

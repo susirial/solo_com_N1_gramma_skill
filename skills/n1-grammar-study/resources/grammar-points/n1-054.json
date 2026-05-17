@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-054",
+  "grammar": "に際して",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "当……之际。",
+  "structure": "N+に際して",
+  "register": "正式书面语",
+  "usage_notes": "用于重要时点、手续、通知，语气郑重。",
+  "examples": [
+    {
+      "jp": "申請に際して、本人確認書類が必要となる。",
+      "zh": "申请时需要本人身份证明文件。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に際し",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に際して」记成“当……之际”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "场合",
+    "手续"
+  ]
+}

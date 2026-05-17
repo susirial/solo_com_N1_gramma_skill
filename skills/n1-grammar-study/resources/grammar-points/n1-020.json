@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-020",
+  "grammar": "としたところで",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "即便假设……也……。",
+  "structure": "普通形+としたところで",
+  "register": "书面语",
+  "usage_notes": "比「にしたところで」更明显带“假设一下”的推论色彩。",
+  "examples": [
+    {
+      "jp": "全員が賛成したとしたところで、予算がなければ実施できない。",
+      "zh": "即便假设所有人都赞成，没有预算也无法实施。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "たところで",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+としたところで”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「としたところで」记成“即便假设……也……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "假定",
+    "推论"
+  ]
+}

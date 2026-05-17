@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-027",
+  "grammar": "ものなら",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "要是能……的话真想……；一旦……就……。",
+  "structure": "V辞书形/可能形+ものなら",
+  "register": "中性",
+  "usage_notes": "有“难以实现的愿望”和“严重结果假设”两种常见用法。",
+  "examples": [
+    {
+      "jp": "やり直せるものなら、あの日に戻りたい。",
+      "zh": "如果能够重来，真想回到那一天。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "とあれば",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形/可能形+ものなら”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「ものなら」记成“要是能……的话真想……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "假设",
+    "愿望"
+  ]
+}

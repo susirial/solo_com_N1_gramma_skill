@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-066",
+  "grammar": "あっての",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "正因为有……才有……。",
+  "structure": "N+あっての",
+  "register": "中性偏书面",
+  "usage_notes": "强调前项是后项赖以成立的基础。",
+  "examples": [
+    {
+      "jp": "顧客の信頼あっての商売だ。",
+      "zh": "生意是建立在顾客信任之上的。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "いかんだ",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「あっての」记成“正因为有……才有……”的场景。",
+  "tags": [
+    "cause_reason",
+    "medium",
+    "n1",
+    "written",
+    "依赖",
+    "基础"
+  ]
+}

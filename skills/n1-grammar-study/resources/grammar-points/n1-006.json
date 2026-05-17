@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-006",
+  "grammar": "をものともせず",
+  "category": {
+    "key": "comparison_contrast",
+    "label": "比较・对照"
+  },
+  "priority": "medium",
+  "meaning": "不把……当回事，顶住……继续……。",
+  "structure": "N+をものともせず",
+  "register": "书面语",
+  "usage_notes": "前项常为困难、批评、危险等阻力，后项多为坚持行动。",
+  "examples": [
+    {
+      "jp": "彼女は周囲の反対をものともせず、海外で起業した。",
+      "zh": "她不顾周围反对，在海外创业了。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にひきかえ",
+      "difference": "同属比较・对照类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「をものともせず」记成“不把……当回事，顶住……继续……”的场景。",
+  "tags": [
+    "comparison_contrast",
+    "medium",
+    "n1",
+    "written",
+    "坚持",
+    "逆境"
+  ]
+}

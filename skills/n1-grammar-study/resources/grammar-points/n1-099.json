@@ -1,0 +1,40 @@
+{
+  "grammar_id": "n1-099",
+  "grammar": "に足りる",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "值得……；足以……。",
+  "structure": "N/辞书形+に足りる",
+  "register": "正式书面语",
+  "usage_notes": "与「に足る」同义，现代书面中也常见。",
+  "examples": [
+    {
+      "jp": "信頼に足りる情報源を確認してから判断したい。",
+      "zh": "我想确认值得信赖的信息来源后再判断。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に足る",
+      "difference": "与「に足る」同义，词形略完整。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/辞书形+に足りる”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に足りる」记成“值得……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "variant",
+    "written",
+    "价值判断"
+  ],
+  "variant_of": "n1-098",
+  "spelling_note": "与「に足る」同义，词形略完整。"
+}

@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-111",
+  "grammar": "んばかりの",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "几乎要……似的……。",
+  "structure": "Vない形/辞书形+んばかりの+N",
+  "register": "书面语",
+  "usage_notes": "作连体修饰，突出程度之强。",
+  "examples": [
+    {
+      "jp": "優勝を喜ぶ選手たちに、飛び上がらんばかりの笑顔が広がった。",
+      "zh": "夺冠的选手们脸上洋溢着几乎要跳起来似的笑容。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にたえない",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Vない形/辞书形+んばかりの+N”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「んばかりの」记成“几乎要……似的……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "written",
+    "夸张"
+  ]
+}

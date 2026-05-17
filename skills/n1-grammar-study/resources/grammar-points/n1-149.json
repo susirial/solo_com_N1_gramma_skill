@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-149",
+  "grammar": "にあって",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "medium",
+  "meaning": "在……情况下；处于……之中。",
+  "structure": "N+にあって",
+  "register": "正式书面语",
+  "usage_notes": "常接时代、局势、非常时期等宏观场景。",
+  "examples": [
+    {
+      "jp": "非常時にあって、冷静な判断が求められる。",
+      "zh": "在非常时期，更需要冷静判断。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にあっても",
+      "difference": "同属依据・场面・标准类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にあって」记成“在……情况下”的场景。",
+  "tags": [
+    "basis_context",
+    "medium",
+    "n1",
+    "written",
+    "场面",
+    "宏观"
+  ]
+}

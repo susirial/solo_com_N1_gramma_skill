@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-018",
+  "grammar": "にしたって",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "即使……也……。",
+  "structure": "N/普通形+にしたって",
+  "register": "口语",
+  "usage_notes": "与「にしても」近义，但更口语、更带主观抱怨。",
+  "examples": [
+    {
+      "jp": "急ぐにしたって、説明ぐらいはしてほしかった。",
+      "zh": "就算赶时间，也希望你至少说明一下。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にしたところで",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+にしたって”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「にしたって」记成“即使……也……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "spoken",
+    "口语",
+    "抱怨"
+  ]
+}

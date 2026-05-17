@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-025",
+  "grammar": "うと〜まいと",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "不管……还是不……。",
+  "structure": "意向形+うと/辞书形+まいと",
+  "register": "文书面语",
+  "usage_notes": "与「ようが〜まいが」相近，语体略硬。",
+  "examples": [
+    {
+      "jp": "彼が認めようと認めまいと、事実は変わらない。",
+      "zh": "不管他承不承认，事实都不会改变。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ようものなら",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意接意向形，不要误接普通形。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「うと〜まいと」记成“不管……还是不……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "并列",
+    "文语"
+  ]
+}

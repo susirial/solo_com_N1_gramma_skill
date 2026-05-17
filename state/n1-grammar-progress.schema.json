@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://solo-skills.local/state/n1-grammar-progress.schema.json",
+  "title": "N1 Grammar Progress Store",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "learner_id",
+    "updated_at",
+    "summary",
+    "grammar_progress"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "learner_id": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "unseen",
+        "learning",
+        "review_due",
+        "mastered",
+        "weak"
+      ],
+      "properties": {
+        "unseen": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "learning": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "review_due": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mastered": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "weak": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "grammar_progress": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/grammarProgressItem"
+      }
+    }
+  },
+  "$defs": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "unseen",
+        "learning",
+        "review_due",
+        "mastered",
+        "weak"
+      ]
+    },
+    "grammarProgressItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "grammar_id",
+        "grammar",
+        "status",
+        "study_count",
+        "mastery_score",
+        "confusions",
+        "last_mode",
+        "next_action",
+        "tags"
+      ],
+      "properties": {
+        "grammar_id": {
+          "type": "string"
+        },
+        "grammar": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "first_studied_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "last_studied_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "review_due_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "study_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mastery_score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "confusions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "last_mode": {
+          "type": "string",
+          "enum": [
+            "new_study",
+            "review",
+            "distinction",
+            "query",
+            "unknown"
+          ]
+        },
+        "last_summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "weak_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "next_action": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

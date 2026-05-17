@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-073",
+  "grammar": "すら",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "high",
+  "meaning": "连……都……。",
+  "structure": "N+すら",
+  "register": "书面语",
+  "usage_notes": "比「さえ」更书面，强调最低限度也达不到。",
+  "examples": [
+    {
+      "jp": "彼は自分の名前すら書けない状態だった。",
+      "zh": "他已经到了连自己的名字都写不出来的状态。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "までのことだ",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「すら」记成“连……都……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "range_limit",
+    "written",
+    "极端例"
+  ]
+}

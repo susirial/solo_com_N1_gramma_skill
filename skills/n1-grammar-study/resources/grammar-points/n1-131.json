@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-131",
+  "grammar": "まい",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "不会……吧；不打算……。",
+  "structure": "V辞书形+まい",
+  "register": "书面语",
+  "usage_notes": "既可表示否定意志，也可表示否定推量。",
+  "examples": [
+    {
+      "jp": "彼は約束した以上、途中で投げ出すまい。",
+      "zh": "既然他答应了，应该不会半途而废。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "まいと",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+まい”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「まい」记成“不会……吧”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "will_constraint",
+    "written",
+    "否定意志",
+    "推量"
+  ]
+}

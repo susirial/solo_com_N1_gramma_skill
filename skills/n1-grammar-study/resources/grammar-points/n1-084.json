@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-084",
+  "grammar": "はおろか",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "high",
+  "meaning": "别说……，连……都不……。",
+  "structure": "N+はおろか",
+  "register": "书面语",
+  "usage_notes": "常与后面的极端例呼应，突出程度之低或情况之差。",
+  "examples": [
+    {
+      "jp": "彼は謝るはおろか、理由の説明すらしなかった。",
+      "zh": "他别说道歉了，连理由都没有说明。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "はさておき",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「はおろか」记成“别说……，连……都不……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "range_limit",
+    "written",
+    "极端例",
+    "递进"
+  ]
+}

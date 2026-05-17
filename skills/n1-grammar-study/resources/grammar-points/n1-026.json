@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-026",
+  "grammar": "ようものなら",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "high",
+  "meaning": "一旦……的话就会……。",
+  "structure": "意向形+ものなら",
+  "register": "强警告色彩",
+  "usage_notes": "多用于极端假设，后项常是严重后果。",
+  "examples": [
+    {
+      "jp": "ここで情報が漏れようものなら、計画全体が崩れる。",
+      "zh": "情报要是一旦在这里泄露，整个计划都会崩盘。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ものなら",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意接意向形，不要误接普通形。"
+  ],
+  "memory_hook": "把「ようものなら」记成“一旦……的话就会……”的场景。",
+  "tags": [
+    "high",
+    "judgment_condition",
+    "n1",
+    "假设",
+    "警告"
+  ]
+}

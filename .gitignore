@@ -1,0 +1,14 @@
+.DS_Store
+.trae/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.venv/
+venv/
+.env
+
+node_modules/
+dist/
+build/

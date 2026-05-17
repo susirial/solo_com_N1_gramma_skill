@@ -1,0 +1,39 @@
+{
+  "grammar_id": "n1-117",
+  "grammar": "ごとく",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "如同……一般。",
+  "structure": "N+ごとく",
+  "register": "文语书面语",
+  "usage_notes": "可表比喻，也可表“像……那样地”修饰动作。",
+  "examples": [
+    {
+      "jp": "彼は風のごとく現れ、風のごとく去った。",
+      "zh": "他如风一般出现，又如风一般离去。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ごとし",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ごとく」记成“如同……一般”的场景。",
+  "tags": [
+    "literary",
+    "medium",
+    "n1",
+    "negative_comment",
+    "written",
+    "文语",
+    "比喻"
+  ]
+}

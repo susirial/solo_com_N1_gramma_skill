@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-079",
+  "grammar": "にとどまらず",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "high",
+  "meaning": "不止……，还……。",
+  "structure": "N+にとどまらず",
+  "register": "书面语",
+  "usage_notes": "用于说明影响、范围、对象超出原先界限。",
+  "examples": [
+    {
+      "jp": "影響は経済にとどまらず、教育現場にも及んでいる。",
+      "zh": "影响不仅限于经济，还波及教育现场。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "といったところだ",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にとどまらず」记成“不止……，还……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "range_limit",
+    "written",
+    "范围扩大"
+  ]
+}

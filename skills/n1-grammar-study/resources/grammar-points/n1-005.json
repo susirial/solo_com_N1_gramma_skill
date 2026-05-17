@@ -1,0 +1,41 @@
+{
+  "grammar_id": "n1-005",
+  "grammar": "にかたくない",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "不难……，很容易……。",
+  "structure": "N/こと+にかたくない",
+  "register": "正式书面语",
+  "usage_notes": "常见于“想像・察する・理解”类表达，表示推断并不困难。",
+  "examples": [
+    {
+      "jp": "被災地の混乱は想像にかたくない。",
+      "zh": "灾区的混乱不难想象。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に難くない",
+      "difference": "平假名写法较多，教学上常与「に難くない」并看。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/こと+にかたくない”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にかたくない」记成“不难……，很容易……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "variant",
+    "written",
+    "书面",
+    "推断"
+  ],
+  "variant_of": "n1-104",
+  "spelling_note": "平假名写法较多，教学上常与「に難くない」并看。"
+}

@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-122",
+  "grammar": "まみれ",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "满是……；沾满……。",
+  "structure": "N+まみれ",
+  "register": "中性",
+  "usage_notes": "多接脏污、汗水、错误、债务等不理想内容。",
+  "examples": [
+    {
+      "jp": "泥まみれになりながら、選手たちは最後まで走り切った。",
+      "zh": "运动员们浑身泥巴地跑到了最后。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ずくめ",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。"
+  ],
+  "memory_hook": "把「まみれ」记成“满是……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "negative_comment",
+    "多为负面",
+    "覆盖"
+  ]
+}

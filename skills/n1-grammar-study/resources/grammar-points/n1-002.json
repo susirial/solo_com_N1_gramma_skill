@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-002",
+  "grammar": "ざるを得ない",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "high",
+  "meaning": "不得不……，不能不……。",
+  "structure": "未然形+ざるを得ない",
+  "register": "书面色彩较强",
+  "usage_notes": "表示受客观形势所迫，不是出于积极意愿。",
+  "examples": [
+    {
+      "jp": "電車が止まり、タクシーで帰らざるを得なかった。",
+      "zh": "电车停运了，只好打车回去。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "べく",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意使用未然形接续，サ变动词多用「せ」系列。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ざるを得ない」记成“不得不……，不能不……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "will_constraint",
+    "written",
+    "被迫",
+    "限制"
+  ]
+}

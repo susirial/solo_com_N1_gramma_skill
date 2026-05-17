@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-087",
+  "grammar": "は別として",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "medium",
+  "meaning": "……另当别论；除……之外。",
+  "structure": "N+は別として",
+  "register": "中性偏书面",
+  "usage_notes": "保留某一因素不谈，对其余部分作判断。",
+  "examples": [
+    {
+      "jp": "費用は別として、この案には賛成できる。",
+      "zh": "费用另当别论，这个方案我赞成。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "だに",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「は別として」记成“……另当别论”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "range_limit",
+    "written",
+    "保留条件"
+  ]
+}

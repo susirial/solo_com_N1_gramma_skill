@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-095",
+  "grammar": "と思いきや",
+  "category": {
+    "key": "comparison_contrast",
+    "label": "比较・对照"
+  },
+  "priority": "medium",
+  "meaning": "本以为……结果却……。",
+  "structure": "普通形+と思いきや",
+  "register": "书面语",
+  "usage_notes": "用于叙述预期与现实相反，带意外感。",
+  "examples": [
+    {
+      "jp": "静かになったと思いきや、突然大きな拍手が起こった。",
+      "zh": "本以为安静下来了，结果突然响起了热烈掌声。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "をものともせず",
+      "difference": "同属比较・对照类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+と思いきや”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「と思いきや」记成“本以为……结果却……”的场景。",
+  "tags": [
+    "comparison_contrast",
+    "medium",
+    "n1",
+    "written",
+    "反转",
+    "意外"
+  ]
+}

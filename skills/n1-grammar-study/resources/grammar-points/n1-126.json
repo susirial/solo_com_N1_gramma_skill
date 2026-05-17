@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-126",
+  "grammar": "べからず",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "不可……；禁止……。",
+  "structure": "V辞书形+べからず",
+  "register": "告示/文语",
+  "usage_notes": "常见于警示牌、规章、格言式表达。",
+  "examples": [
+    {
+      "jp": "関係者以外立ち入るべからず。",
+      "zh": "无关人员禁止入内。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "べからざる",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+べからず”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「べからず」记成“不可……”的场景。",
+  "tags": [
+    "literary",
+    "medium",
+    "n1",
+    "will_constraint",
+    "文语",
+    "禁止"
+  ]
+}

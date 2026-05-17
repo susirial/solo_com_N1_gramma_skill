@@ -1,0 +1,41 @@
+{
+  "grammar_id": "n1-059",
+  "grammar": "ゆえに",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "因此；因为……。",
+  "structure": "N/普通形+ゆえに",
+  "register": "正式书面语",
+  "usage_notes": "既可接前项作原因，也可独立承上启下表示“因此”。",
+  "examples": [
+    {
+      "jp": "前例のない事態である。ゆえに、慎重な判断が求められる。",
+      "zh": "这是前所未有的事态，因此需要慎重判断。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ゆえ",
+      "difference": "比「ゆえ」更常作为独立连接成分出现。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+ゆえに”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ゆえに」记成“因此”的场景。",
+  "tags": [
+    "cause_reason",
+    "medium",
+    "n1",
+    "variant",
+    "written",
+    "书面连接",
+    "理由"
+  ],
+  "variant_of": "n1-058",
+  "spelling_note": "比「ゆえ」更常作为独立连接成分出现。"
+}

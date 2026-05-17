@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-072",
+  "grammar": "だに",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "high",
+  "meaning": "甚至……；哪怕只是……。",
+  "structure": "N/句+だに",
+  "register": "文语色彩浓",
+  "usage_notes": "常见于“想像するだに”之类固定表达，带强烈感情色彩。",
+  "examples": [
+    {
+      "jp": "想像するだに胸が痛む。",
+      "zh": "哪怕只是想象一下都让人心痛。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "すら",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/句+だに”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「だに」记成“甚至……”的场景。",
+  "tags": [
+    "high",
+    "literary",
+    "n1",
+    "range_limit",
+    "文语",
+    "极端例"
+  ]
+}

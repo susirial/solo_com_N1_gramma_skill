@@ -1,0 +1,35 @@
+{
+  "grammar_id": "n1-082",
+  "grammar": "ないまでも",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "medium",
+  "meaning": "即便达不到……，至少也……。",
+  "structure": "ない形+ないまでも",
+  "register": "中性",
+  "usage_notes": "前项是较高要求，后项是退一步后的最低标准。",
+  "examples": [
+    {
+      "jp": "毎日は無理ないまでも、週に一度は復習したい。",
+      "zh": "即便做不到每天，也想每周复习一次。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "はもとより",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“ない形+ないまでも”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「ないまでも」记成“即便达不到……，至少也……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "range_limit",
+    "退一步"
+  ]
+}

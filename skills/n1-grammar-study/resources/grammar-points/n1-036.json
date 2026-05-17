@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-036",
+  "grammar": "なり",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "一……就……。",
+  "structure": "V辞书形+なり",
+  "register": "书面语",
+  "usage_notes": "后项多为紧接而来的动作，常见于叙述文。",
+  "examples": [
+    {
+      "jp": "部屋に入るなり、彼は倒れ込むように寝た。",
+      "zh": "他一进房间就倒头睡下了。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "そばから",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+なり”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「なり」记成“一……就……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "先后",
+    "叙述"
+  ]
+}

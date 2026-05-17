@@ -1,0 +1,41 @@
+{
+  "grammar_id": "n1-145",
+  "grammar": "に即しては",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "medium",
+  "meaning": "就……而言，若按……来看。",
+  "structure": "N+に即しては",
+  "register": "正式书面语",
+  "usage_notes": "是「に即して」加提示助词后的评述形式。",
+  "examples": [
+    {
+      "jp": "教育の目的に即しては、この評価方法には再考の余地がある。",
+      "zh": "若从教育目的来看，这种评价方式还有再考虑的空间。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に即して",
+      "difference": "在「に即して」基础上加「は」突出评述角度。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に即しては」记成“就……而言，若按……来看”的场景。",
+  "tags": [
+    "basis_context",
+    "medium",
+    "n1",
+    "variant",
+    "written",
+    "依据",
+    "评述"
+  ],
+  "variant_of": "n1-144",
+  "spelling_note": "在「に即して」基础上加「は」突出评述角度。"
+}

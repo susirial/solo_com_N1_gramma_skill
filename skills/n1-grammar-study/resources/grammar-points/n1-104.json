@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-104",
+  "grammar": "に難くない",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "high",
+  "meaning": "不难……；很容易……。",
+  "structure": "N/こと+に難くない",
+  "register": "正式书面语",
+  "usage_notes": "常见于“想像・理解・推察”类名词后。",
+  "examples": [
+    {
+      "jp": "当時の担当者が苦慮したことは想像に難くない。",
+      "zh": "当时负责人的苦衷不难想象。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "の極み",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/こと+に難くない”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に難くない」记成“不难……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "high",
+    "n1",
+    "written",
+    "书面",
+    "推断"
+  ]
+}

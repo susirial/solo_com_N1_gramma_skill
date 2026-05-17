@@ -1,0 +1,39 @@
+{
+  "grammar_id": "n1-058",
+  "grammar": "ゆえ",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "high",
+  "meaning": "因为……；由于……。",
+  "structure": "N/普通形+ゆえ",
+  "register": "文语/正式书面语",
+  "usage_notes": "多见于演讲、公文、论述，语体古雅。",
+  "examples": [
+    {
+      "jp": "健康上の理由ゆえ、今回の会合は欠席いたします。",
+      "zh": "由于健康原因，这次会议我将缺席。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ゆえに",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+ゆえ”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ゆえ」记成“因为……”的场景。",
+  "tags": [
+    "cause_reason",
+    "high",
+    "literary",
+    "n1",
+    "written",
+    "文语",
+    "理由"
+  ]
+}

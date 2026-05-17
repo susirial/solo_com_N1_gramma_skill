@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-009",
+  "grammar": "に相違ない",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "一定……，毫无疑问……。",
+  "structure": "普通形+に相違ない",
+  "register": "郑重书面语",
+  "usage_notes": "比「に違いない」更正式，更像论证后的断定。",
+  "examples": [
+    {
+      "jp": "これだけ証拠がそろえば、彼が関与したに相違ない。",
+      "zh": "证据这么齐全，他一定牵涉其中。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "とはいえ",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+に相違ない”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に相違ない」记成“一定……，毫无疑问……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "书面",
+    "断定"
+  ]
+}

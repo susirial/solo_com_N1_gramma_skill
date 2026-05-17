@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-147",
+  "grammar": "に則って",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "medium",
+  "meaning": "按照……；根据……。",
+  "structure": "N+に則って",
+  "register": "正式书面语",
+  "usage_notes": "与「に則して」近义，动词性更明显，常接实际行动。",
+  "examples": [
+    {
+      "jp": "マニュアルに則って、順に設定してください。",
+      "zh": "请按照手册依次进行设置。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に照らして",
+      "difference": "同属依据・场面・标准类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に則って」记成“按照……”的场景。",
+  "tags": [
+    "basis_context",
+    "medium",
+    "n1",
+    "written",
+    "依据",
+    "规范"
+  ]
+}

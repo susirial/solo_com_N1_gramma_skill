@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-042",
+  "grammar": "たが最後",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "一旦……就必然……。",
+  "structure": "Vた+が最後",
+  "register": "强烈书面语",
+  "usage_notes": "常接不可逆或严重后果，带警示感。",
+  "examples": [
+    {
+      "jp": "この機密が外に出たが最後、会社の信用は一気に失われる。",
+      "zh": "这份机密一旦外泄，公司信誉就会瞬间丧失。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "が最後",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Vた+が最後”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「たが最後」记成“一旦……就必然……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "严重结果",
+    "条件"
+  ]
+}

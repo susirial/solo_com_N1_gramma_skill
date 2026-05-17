@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-112",
+  "grammar": "ではあるまいし",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "high",
+  "meaning": "又不是……，何必……。",
+  "structure": "普通形/N+ではあるまいし",
+  "register": "口语/书面均可",
+  "usage_notes": "带责备或不满，表示前提根本不成立。",
+  "examples": [
+    {
+      "jp": "子どもではあるまいし、その程度で泣くな。",
+      "zh": "又不是小孩子，别因为那点事就哭。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "きらいがある",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形/N+ではあるまいし”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「ではあるまいし」记成“又不是……，何必……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "negative_comment",
+    "spoken",
+    "written",
+    "责怪"
+  ]
+}

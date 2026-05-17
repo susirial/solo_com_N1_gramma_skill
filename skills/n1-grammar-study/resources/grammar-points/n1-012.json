@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-012",
+  "grammar": "といえども",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "即使……也……。",
+  "structure": "N/普通形+といえども",
+  "register": "文语色彩浓",
+  "usage_notes": "多用于原则、规则、评价等正式书面场合。",
+  "examples": [
+    {
+      "jp": "子どもといえども、他人を傷つけてよい理由にはならない。",
+      "zh": "即使是孩子，也不能成为伤害他人的理由。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にせよ",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+といえども”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「といえども」记成“即使……也……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "literary",
+    "medium",
+    "n1",
+    "文语",
+    "让步"
+  ]
+}

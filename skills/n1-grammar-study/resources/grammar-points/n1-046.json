@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-046",
+  "grammar": "を限りに",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "以……为限；到……为止。",
+  "structure": "N+を限りに",
+  "register": "书面语",
+  "usage_notes": "常用于截止、结束、退休等正式通知。",
+  "examples": [
+    {
+      "jp": "本日を限りに、このサービスは終了いたします。",
+      "zh": "本服务于今日截止结束。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "をもって",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「を限りに」记成“以……为限”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "截止",
+    "正式"
+  ]
+}

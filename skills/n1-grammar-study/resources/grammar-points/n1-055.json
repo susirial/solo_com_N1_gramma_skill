@@ -1,0 +1,41 @@
+{
+  "grammar_id": "n1-055",
+  "grammar": "に際し",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "medium",
+  "meaning": "当……之际。",
+  "structure": "N+に際し",
+  "register": "正式书面语",
+  "usage_notes": "是「に際して」的紧凑型，公文语感更强。",
+  "examples": [
+    {
+      "jp": "卒業に際し、恩師への感謝を改めて感じた。",
+      "zh": "临近毕业之际，再次感受到对恩师的感谢。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に際して",
+      "difference": "与「に際して」语义相同，文面更紧凑。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に際し」记成“当……之际”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "time_sequence",
+    "variant",
+    "written",
+    "公文",
+    "场合"
+  ],
+  "variant_of": "n1-054",
+  "spelling_note": "与「に際して」语义相同，文面更紧凑。"
+}

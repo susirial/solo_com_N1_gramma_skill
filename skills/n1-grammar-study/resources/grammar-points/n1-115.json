@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-115",
+  "grammar": "ときたら",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "说到……那可真是……。",
+  "structure": "N+ときたら",
+  "register": "口语",
+  "usage_notes": "常带不满、吐槽、评价色彩。",
+  "examples": [
+    {
+      "jp": "うちの弟ときたら、片づけを全くしない。",
+      "zh": "说起我弟弟，那可真是一点都不收拾。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ごとき",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。"
+  ],
+  "memory_hook": "把「ときたら」记成“说到……那可真是……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "negative_comment",
+    "spoken",
+    "口语",
+    "抱怨"
+  ]
+}

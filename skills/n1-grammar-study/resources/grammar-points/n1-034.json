@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-034",
+  "grammar": "や否や",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "刚一……就……。",
+  "structure": "V辞书形+や否や",
+  "register": "书面语",
+  "usage_notes": "强调前后动作几乎无间隔，常见于叙述文。",
+  "examples": [
+    {
+      "jp": "ベルが鳴るや否や、学生たちは教室を飛び出した。",
+      "zh": "铃声刚一响，学生们就冲出了教室。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "が早いか",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+や否や”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「や否や」记成“刚一……就……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "先后",
+    "瞬时"
+  ]
+}

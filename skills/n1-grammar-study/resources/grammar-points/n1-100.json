@@ -1,0 +1,40 @@
+{
+  "grammar_id": "n1-100",
+  "grammar": "にたる",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "值得……；足以……。",
+  "structure": "N/辞书形+にたる",
+  "register": "正式书面语",
+  "usage_notes": "平假名写法，用于保留读音或降低汉字密度。",
+  "examples": [
+    {
+      "jp": "記録にたる成果ではあるが、まだ課題も多い。",
+      "zh": "虽算得上是值得记载的成果，但问题仍很多。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に足る",
+      "difference": "平假名表记，与「に足る」同义。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/辞书形+にたる”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にたる」记成“值得……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "variant",
+    "written",
+    "价值判断"
+  ],
+  "variant_of": "n1-098",
+  "spelling_note": "平假名表记，与「に足る」同义。"
+}

@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-096",
+  "grammar": "てやまない",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "high",
+  "meaning": "一直……不已。",
+  "structure": "Vて+やまない",
+  "register": "书面语",
+  "usage_notes": "多接愿望、敬爱、期待等持续性强烈感情。",
+  "examples": [
+    {
+      "jp": "被災地の一日も早い復興を願ってやまない。",
+      "zh": "衷心祈愿灾区早日复兴。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "を禁じ得ない",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Vて+やまない”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「てやまない」记成“一直……不已”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "high",
+    "n1",
+    "written",
+    "情感持续"
+  ]
+}

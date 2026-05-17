@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-146",
+  "grammar": "に則して",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "medium",
+  "meaning": "依据……标准；按照……原则。",
+  "structure": "N+に則して",
+  "register": "正式书面语",
+  "usage_notes": "强调遵循规则、制度、方针等规范性依据。",
+  "examples": [
+    {
+      "jp": "規定に則して処理を進める。",
+      "zh": "按照规定推进处理。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に則って",
+      "difference": "同属依据・场面・标准类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に則して」记成“依据……标准”的场景。",
+  "tags": [
+    "basis_context",
+    "medium",
+    "n1",
+    "written",
+    "依据",
+    "规范"
+  ]
+}

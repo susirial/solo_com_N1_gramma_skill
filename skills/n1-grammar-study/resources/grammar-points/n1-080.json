@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-080",
+  "grammar": "といったところだ",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "medium",
+  "meaning": "大致也就是……。",
+  "structure": "普通形+といったところだ",
+  "register": "中性",
+  "usage_notes": "表示概略判断、保守估计。",
+  "examples": [
+    {
+      "jp": "完成度は七割といったところだ。",
+      "zh": "完成度大概也就七成。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "といったところで",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+といったところだ”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「といったところだ」记成“大致也就是……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "range_limit",
+    "保守判断",
+    "概数"
+  ]
+}

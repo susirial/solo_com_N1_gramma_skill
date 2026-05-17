@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-040",
+  "grammar": "かたがた",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "medium",
+  "meaning": "借……之便，同时……。",
+  "structure": "N+かたがた",
+  "register": "郑重书面语",
+  "usage_notes": "常用于拜访、致意、报告等正式场合。",
+  "examples": [
+    {
+      "jp": "ご報告かたがた、お礼に伺いました。",
+      "zh": "我借着汇报的机会，也顺便来致谢。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ところを",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「かたがた」记成“借……之便，同时……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "time_sequence",
+    "written",
+    "正式",
+    "顺便"
+  ]
+}

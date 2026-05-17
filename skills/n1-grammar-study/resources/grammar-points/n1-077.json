@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-077",
+  "grammar": "ならでは",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "high",
+  "meaning": "只有……才有的。",
+  "structure": "N+ならでは",
+  "register": "中性偏书面",
+  "usage_notes": "强调某对象独有的特征、价值或做法。",
+  "examples": [
+    {
+      "jp": "職人ならではの細やかな仕上がりだ。",
+      "zh": "这是只有匠人才有的细腻做工。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ならではの",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ならでは」记成“只有……才有的”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "range_limit",
+    "written",
+    "独特性"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-028",
+  "grammar": "とあれば",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "如果是为了……的话。",
+  "structure": "N/普通形+とあれば",
+  "register": "书面语",
+  "usage_notes": "给出特殊条件后，表示愿意付出或某反应理所当然。",
+  "examples": [
+    {
+      "jp": "家族のためとあれば、彼はどんな苦労も引き受ける。",
+      "zh": "如果是为了家人，他什么辛苦都愿意承担。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ともなると",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+とあれば”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「とあれば」记成“如果是为了……的话”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "动机",
+    "条件"
+  ]
+}

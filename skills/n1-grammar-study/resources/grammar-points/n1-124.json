@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-124",
+  "grammar": "べく",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "high",
+  "meaning": "为了……；以便……。",
+  "structure": "V辞书形+べく",
+  "register": "正式书面语",
+  "usage_notes": "表示明确目的，也见于部分固定书面结构。",
+  "examples": [
+    {
+      "jp": "事実を確かめるべく、現地調査を行った。",
+      "zh": "为了确认事实，进行了实地调查。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "べくして",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+べく”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「べく」记成“为了……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "will_constraint",
+    "written",
+    "书面",
+    "目的"
+  ]
+}

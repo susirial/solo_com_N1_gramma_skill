@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-076",
+  "grammar": "をおいてほかにない",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "medium",
+  "meaning": "除……之外别无他人。",
+  "structure": "N+をおいてほかにない",
+  "register": "正式书面语",
+  "usage_notes": "比「をおいて」更明确地断定唯一选择。",
+  "examples": [
+    {
+      "jp": "この問題を解決できるのは、彼女をおいてほかにない。",
+      "zh": "能解决这个问题的人，除了她没有别人。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ならでは",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「をおいてほかにない」记成“除……之外别无他人”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "range_limit",
+    "written",
+    "唯一"
+  ]
+}

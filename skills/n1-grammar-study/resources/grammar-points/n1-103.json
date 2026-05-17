@@ -1,0 +1,40 @@
+{
+  "grammar_id": "n1-103",
+  "grammar": "にたえる",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "经得起……；值得……。",
+  "structure": "N/V辞书形+にたえる",
+  "register": "正式书面语",
+  "usage_notes": "平假名写法，核心义与「に堪える」相同。",
+  "examples": [
+    {
+      "jp": "再読にたえる文章は、構成にも無駄がない。",
+      "zh": "经得起反复阅读的文章，在结构上也没有多余之处。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に堪える",
+      "difference": "平假名表记，与「に堪える」同义。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/V辞书形+にたえる”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にたえる」记成“经得起……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "variant",
+    "written",
+    "价值/耐受"
+  ],
+  "variant_of": "n1-102",
+  "spelling_note": "平假名表记，与「に堪える」同义。"
+}

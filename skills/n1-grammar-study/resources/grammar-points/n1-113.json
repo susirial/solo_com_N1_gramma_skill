@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-113",
+  "grammar": "きらいがある",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "high",
+  "meaning": "有……的倾向。",
+  "structure": "N/V辞书形+きらいがある",
+  "register": "书面语",
+  "usage_notes": "多用于带轻度批评的客观评价。",
+  "examples": [
+    {
+      "jp": "この議論は結論を急ぎすぎるきらいがある。",
+      "zh": "这场讨论有过于急着下结论的倾向。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "始末だ",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/V辞书形+きらいがある”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「きらいがある」记成“有……的倾向”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "negative_comment",
+    "written",
+    "负面倾向"
+  ]
+}

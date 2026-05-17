@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-037",
+  "grammar": "そばから",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "刚……就又……；边……边不断……。",
+  "structure": "V辞书形+そばから",
+  "register": "口语/书面均可",
+  "usage_notes": "常用于相同或相反动作反复发生，含无奈。",
+  "examples": [
+    {
+      "jp": "片づけるそばから、子どもがおもちゃを散らかす。",
+      "zh": "刚收拾好，孩子又把玩具弄得一团乱。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "かたわら",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+そばから”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「そばから」记成“刚……就又……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "spoken",
+    "time_sequence",
+    "written",
+    "反复",
+    "无奈"
+  ]
+}

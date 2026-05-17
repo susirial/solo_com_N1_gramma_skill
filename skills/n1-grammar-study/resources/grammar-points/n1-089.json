@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-089",
+  "grammar": "にもまして",
+  "category": {
+    "key": "comparison_contrast",
+    "label": "比较・对照"
+  },
+  "priority": "medium",
+  "meaning": "比……更……。",
+  "structure": "N+にもまして",
+  "register": "书面语",
+  "usage_notes": "表示程度进一步超过比较基准。",
+  "examples": [
+    {
+      "jp": "今年は例年にもまして、観光客が増えている。",
+      "zh": "今年游客比往年更多。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "もさることながら",
+      "difference": "同属比较・对照类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にもまして」记成“比……更……”的场景。",
+  "tags": [
+    "comparison_contrast",
+    "medium",
+    "n1",
+    "written",
+    "程度加强"
+  ]
+}

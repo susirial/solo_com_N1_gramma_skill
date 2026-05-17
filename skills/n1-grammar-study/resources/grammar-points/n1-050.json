@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-050",
+  "grammar": "に先立ち",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "medium",
+  "meaning": "先于……；在……之前。",
+  "structure": "N+に先立ち",
+  "register": "郑重书面语",
+  "usage_notes": "多用于仪式、活动、调查等正式安排。",
+  "examples": [
+    {
+      "jp": "開会に先立ち、主催者からご挨拶を申し上げます。",
+      "zh": "会议开始前，先由主办方致辞。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に先立って",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に先立ち」记成“先于……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "time_sequence",
+    "written",
+    "先行",
+    "正式"
+  ]
+}

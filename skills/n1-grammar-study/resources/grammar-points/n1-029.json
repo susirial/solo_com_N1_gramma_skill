@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-029",
+  "grammar": "ともなると",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "一到……阶段，就会……。",
+  "structure": "N+ともなると",
+  "register": "书面/说明文常见",
+  "usage_notes": "表示到了某阶段后，情况自然发生变化。",
+  "examples": [
+    {
+      "jp": "師走ともなると、町は一気に慌ただしくなる。",
+      "zh": "一到年底，街上就一下子忙碌起来。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ともなれば",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ともなると」记成“一到……阶段，就会……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "阶段变化"
+  ]
+}

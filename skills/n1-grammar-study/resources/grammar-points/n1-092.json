@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-092",
+  "grammar": "をしりめに",
+  "category": {
+    "key": "comparison_contrast",
+    "label": "比较・对照"
+  },
+  "priority": "medium",
+  "meaning": "把……甩在一边；无视……。",
+  "structure": "N+をしりめに",
+  "register": "书面语",
+  "usage_notes": "与「をよそに」相近，但“轻蔑地不顾”语感更强。",
+  "examples": [
+    {
+      "jp": "批判をしりめに、新制度は次々と導入された。",
+      "zh": "无视批评，新制度接连被导入。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ながらも",
+      "difference": "同属比较・对照类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「をしりめに」记成“把……甩在一边”的场景。",
+  "tags": [
+    "comparison_contrast",
+    "medium",
+    "n1",
+    "written",
+    "强态度",
+    "无视"
+  ]
+}

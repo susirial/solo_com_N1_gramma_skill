@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-008",
+  "grammar": "わけではない",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "并不是……；并非完全……。",
+  "structure": "普通形+わけではない",
+  "register": "书面/口语均可",
+  "usage_notes": "典型部分否定，用于纠正理解或补充限定条件。",
+  "examples": [
+    {
+      "jp": "毎日残業しているが、仕事が嫌いなわけではない。",
+      "zh": "虽然天天加班，但并不是讨厌工作。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に相違ない",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+わけではない”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「わけではない」记成“并不是……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "spoken",
+    "written",
+    "部分否定"
+  ]
+}

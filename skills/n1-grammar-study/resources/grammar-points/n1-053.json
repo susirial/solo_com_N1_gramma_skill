@@ -1,0 +1,41 @@
+{
+  "grammar_id": "n1-053",
+  "grammar": "にあたって",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "在……之际。",
+  "structure": "N+にあたって",
+  "register": "正式书面语",
+  "usage_notes": "比「にあたり」更常见于说明、手续、合同场景。",
+  "examples": [
+    {
+      "jp": "契約締結にあたって、条件を再確認した。",
+      "zh": "在签订合同之际，重新确认了条件。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にあたり",
+      "difference": "与「にあたり」近义，现代说明文中更常见。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にあたって」记成“在……之际”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "variant",
+    "written",
+    "场合",
+    "正式"
+  ],
+  "variant_of": "n1-052",
+  "spelling_note": "与「にあたり」近义，现代说明文中更常见。"
+}

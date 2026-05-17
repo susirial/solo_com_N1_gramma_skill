@@ -1,0 +1,39 @@
+{
+  "grammar_id": "n1-116",
+  "grammar": "ごとき",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "……之流；像……这种。",
+  "structure": "N+ごとき",
+  "register": "文语/书面语",
+  "usage_notes": "多带轻视，也可用于自谦。",
+  "examples": [
+    {
+      "jp": "初心者ごときが口を出す問題ではない。",
+      "zh": "这不是初学者之流该插嘴的问题。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ごとく",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ごとき」记成“……之流”的场景。",
+  "tags": [
+    "literary",
+    "medium",
+    "n1",
+    "negative_comment",
+    "written",
+    "文语",
+    "轻视"
+  ]
+}

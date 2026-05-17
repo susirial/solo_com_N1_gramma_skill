@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-088",
+  "grammar": "にひきかえ",
+  "category": {
+    "key": "comparison_contrast",
+    "label": "比较・对照"
+  },
+  "priority": "high",
+  "meaning": "与……相比，正相反。",
+  "structure": "N+にひきかえ",
+  "register": "书面语",
+  "usage_notes": "突出两个对象在性质、结果上的鲜明对照。",
+  "examples": [
+    {
+      "jp": "兄が慎重なのにひきかえ、弟は決断が早い。",
+      "zh": "和慎重的哥哥相反，弟弟做决定很快。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にもまして",
+      "difference": "同属比较・对照类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にひきかえ」记成“与……相比，正相反”的场景。",
+  "tags": [
+    "comparison_contrast",
+    "high",
+    "n1",
+    "written",
+    "对比"
+  ]
+}

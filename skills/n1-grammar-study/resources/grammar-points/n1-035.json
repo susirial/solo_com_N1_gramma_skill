@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-035",
+  "grammar": "が早いか",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "刚一……就……。",
+  "structure": "V辞书形+が早いか",
+  "register": "书面语",
+  "usage_notes": "强调动作紧接发生，常带观察者惊讶语感。",
+  "examples": [
+    {
+      "jp": "席に着くが早いか、彼はパソコンを開いた。",
+      "zh": "他刚一坐下就打开了电脑。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "なり",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+が早いか”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「が早いか」记成“刚一……就……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "先后",
+    "瞬时"
+  ]
+}

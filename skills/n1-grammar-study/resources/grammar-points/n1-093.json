@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-093",
+  "grammar": "ながらも",
+  "category": {
+    "key": "comparison_contrast",
+    "label": "比较・对照"
+  },
+  "priority": "medium",
+  "meaning": "虽然……但仍……。",
+  "structure": "ます形+ながらも",
+  "register": "书面语",
+  "usage_notes": "前后项并存，强调克服内心或现实阻碍。",
+  "examples": [
+    {
+      "jp": "不安を抱えながらも、彼は前に進む決断をした。",
+      "zh": "虽然心怀不安，他还是决定向前迈进。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ものの",
+      "difference": "同属比较・对照类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“ます形+ながらも”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ながらも」记成“虽然……但仍……”的场景。",
+  "tags": [
+    "comparison_contrast",
+    "medium",
+    "n1",
+    "written",
+    "并存",
+    "让步"
+  ]
+}

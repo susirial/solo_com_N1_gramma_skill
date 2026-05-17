@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-024",
+  "grammar": "ようが〜まいが",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "不管……还是不……。",
+  "structure": "意向形+ようが/辞书形+まいが",
+  "register": "书面语",
+  "usage_notes": "表示无论某动作发生与否，后项结论都不变。",
+  "examples": [
+    {
+      "jp": "本人が来ようが来まいが、会議は始める。",
+      "zh": "无论本人来不来，会议都开始。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "うと〜まいと",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意接意向形，不要误接普通形。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ようが〜まいが」记成“不管……还是不……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "并列",
+    "意向形"
+  ]
+}

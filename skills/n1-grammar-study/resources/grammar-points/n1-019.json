@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-019",
+  "grammar": "にしたところで",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "即便……也……。",
+  "structure": "N/普通形+にしたところで",
+  "register": "书面语",
+  "usage_notes": "多导向“结果也不会有多大变化”的消极判断。",
+  "examples": [
+    {
+      "jp": "今から謝ったにしたところで、失った信用はすぐには戻らない。",
+      "zh": "即便现在道歉，失去的信用也不会立刻回来。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "としたところで",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+にしたところで”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にしたところで」记成“即便……也……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "假定",
+    "消极结果"
+  ]
+}

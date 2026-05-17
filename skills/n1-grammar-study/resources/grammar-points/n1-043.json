@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-043",
+  "grammar": "が最後",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "medium",
+  "meaning": "一旦……就……。",
+  "structure": "V辞书形/た形+が最後",
+  "register": "书面语",
+  "usage_notes": "与「たが最後」近义，强调一开始就停不下来或后果固定。",
+  "examples": [
+    {
+      "jp": "彼は言い出したが最後、人の意見を聞かない。",
+      "zh": "他一旦开口，就不听别人的意见了。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "からというもの",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形/た形+が最後”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「が最後」记成“一旦……就……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "time_sequence",
+    "written",
+    "不可逆",
+    "条件"
+  ]
+}

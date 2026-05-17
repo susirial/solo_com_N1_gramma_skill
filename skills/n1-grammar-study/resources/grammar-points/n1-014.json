@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-014",
+  "grammar": "にせよ〜にせよ",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "无论是……还是……。",
+  "structure": "AにせよBにせよ",
+  "register": "书面语",
+  "usage_notes": "前后两项多为对立或并列选择，后项给出共同结论。",
+  "examples": [
+    {
+      "jp": "賛成にせよ反対にせよ、理由は明確に述べるべきだ。",
+      "zh": "无论赞成还是反对，都应明确说明理由。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にしろ",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“AにせよBにせよ”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にせよ〜にせよ」记成“无论是……还是……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "并列",
+    "选择"
+  ]
+}

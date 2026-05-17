@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-010",
+  "grammar": "とはいえ",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "high",
+  "meaning": "虽说……但是……。",
+  "structure": "句子/普通形+とはいえ",
+  "register": "书面常用",
+  "usage_notes": "承认前项成立，但真正要说的话在后项。",
+  "examples": [
+    {
+      "jp": "春とはいえ、山の朝はまだ冷える。",
+      "zh": "虽说是春天，山里的早晨还是很冷。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "とはいうものの",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“句子/普通形+とはいえ”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「とはいえ」记成“虽说……但是……”的场景。",
+  "tags": [
+    "high",
+    "judgment_condition",
+    "n1",
+    "written",
+    "让步"
+  ]
+}

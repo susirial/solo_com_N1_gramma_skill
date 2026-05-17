@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-143",
+  "grammar": "を余儀なくさせる",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "迫使……不得不……。",
+  "structure": "N+を余儀なくさせる",
+  "register": "书面/新闻常用",
+  "usage_notes": "使役形，突出外部因素对他方造成的强制结果。",
+  "examples": [
+    {
+      "jp": "急激な円安は企業に価格改定を余儀なくさせた。",
+      "zh": "急剧的日元贬值迫使企业不得不调整价格。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ざるを得ない",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「を余儀なくさせる」记成“迫使……不得不……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "will_constraint",
+    "written",
+    "使役",
+    "新闻"
+  ]
+}

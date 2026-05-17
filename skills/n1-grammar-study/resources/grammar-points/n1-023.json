@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-023",
+  "grammar": "ようと",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "不管……也……。",
+  "structure": "意向形+ようと",
+  "register": "书面语",
+  "usage_notes": "与「ようが」近义，常见于较固定的并列表达。",
+  "examples": [
+    {
+      "jp": "雨が降ろうと、試合は予定通り行う。",
+      "zh": "不管下不下雨，比赛都按计划进行。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ようが〜まいが",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意接意向形，不要误接普通形。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ようと」记成“不管……也……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "意向形",
+    "让步"
+  ]
+}

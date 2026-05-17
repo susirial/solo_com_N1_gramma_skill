@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-132",
+  "grammar": "まいと",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "为了不……；抱着不……的决心。",
+  "structure": "V辞书形+まいと",
+  "register": "书面语",
+  "usage_notes": "多接努力、警惕、忍耐等行为。",
+  "examples": [
+    {
+      "jp": "同じ失敗を繰り返すまいと、手順を見直した。",
+      "zh": "为了不重蹈覆辙，他重新检查了流程。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ではすまない",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+まいと”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「まいと」记成“为了不……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "will_constraint",
+    "written",
+    "意志",
+    "目的"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-069",
+  "grammar": "いかんでは",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "根据……，有可能……。",
+  "structure": "N+いかんでは",
+  "register": "正式书面语",
+  "usage_notes": "比「いかんで」更容易引出条件分支或变化。",
+  "examples": [
+    {
+      "jp": "交渉の結果いかんでは、発売時期が延期される。",
+      "zh": "根据交涉结果，发售时间可能延期。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "いかんによらず",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「いかんでは」记成“根据……，有可能……”的场景。",
+  "tags": [
+    "cause_reason",
+    "medium",
+    "n1",
+    "written",
+    "条件依赖"
+  ]
+}

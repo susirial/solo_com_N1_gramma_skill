@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-090",
+  "grammar": "もさることながら",
+  "category": {
+    "key": "comparison_contrast",
+    "label": "比较・对照"
+  },
+  "priority": "high",
+  "meaning": "……固然如此，更重要的是……。",
+  "structure": "N+もさることながら",
+  "register": "书面语",
+  "usage_notes": "承认前项重要，再补充另一个更值得注意的点。",
+  "examples": [
+    {
+      "jp": "価格もさることながら、長く使える点が評価されている。",
+      "zh": "价格固然重要，更受好评的是它耐用。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "をよそに",
+      "difference": "同属比较・对照类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「もさることながら」记成“……固然如此，更重要的是……”的场景。",
+  "tags": [
+    "comparison_contrast",
+    "high",
+    "n1",
+    "written",
+    "补充重点"
+  ]
+}

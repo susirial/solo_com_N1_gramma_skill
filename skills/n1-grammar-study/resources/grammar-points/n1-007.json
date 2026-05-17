@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-007",
+  "grammar": "とは言えない",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "不能说……，很难断定……。",
+  "structure": "普通形+とは言えない",
+  "register": "中性",
+  "usage_notes": "用于委婉否定某一判断，保留余地。",
+  "examples": [
+    {
+      "jp": "この結果だけでは成功したとは言えない。",
+      "zh": "仅凭这个结果还不能说已经成功。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "わけではない",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+とは言えない”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「とは言えない」记成“不能说……，很难断定……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "判断",
+    "委婉"
+  ]
+}

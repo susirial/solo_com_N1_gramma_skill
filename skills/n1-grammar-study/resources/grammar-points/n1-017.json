@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-017",
+  "grammar": "にしても",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "high",
+  "meaning": "即使……也……；就算考虑到……。",
+  "structure": "N/普通形+にしても",
+  "register": "中性",
+  "usage_notes": "常带“即便如此也超出预想”的语感。",
+  "examples": [
+    {
+      "jp": "初めてにしても、これほど上手に書けるのは驚きだ。",
+      "zh": "就算是第一次，能写得这么好也很让人吃惊。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にしたって",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+にしても”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「にしても」记成“即使……也……”的场景。",
+  "tags": [
+    "high",
+    "judgment_condition",
+    "n1",
+    "让步",
+    "评价"
+  ]
+}

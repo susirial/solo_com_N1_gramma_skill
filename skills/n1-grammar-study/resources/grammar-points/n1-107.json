@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-107",
+  "grammar": "極まる",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "极其……；再……不过。",
+  "structure": "N/ます形+極まる",
+  "register": "强书面语",
+  "usage_notes": "带强烈断定评价，常接负面性质词。",
+  "examples": [
+    {
+      "jp": "その対応は無責任極まるものだ。",
+      "zh": "那种应对可说是极其不负责任。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "極まりない",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/ます形+極まる”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「極まる」记成“极其……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "written",
+    "极致评价"
+  ]
+}

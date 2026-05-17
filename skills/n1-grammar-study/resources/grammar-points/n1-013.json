@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-013",
+  "grammar": "にせよ",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "high",
+  "meaning": "即使……也……；就算……也……。",
+  "structure": "N/普通形+にせよ",
+  "register": "书面语",
+  "usage_notes": "常先承认某种情况成立，再提出判断或限制。",
+  "examples": [
+    {
+      "jp": "事実にせよ、今この場で公表するのは早い。",
+      "zh": "即便那是事实，现在公开也还太早。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にせよ〜にせよ",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+にせよ”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にせよ」记成“即使……也……”的场景。",
+  "tags": [
+    "high",
+    "judgment_condition",
+    "n1",
+    "written",
+    "假定",
+    "让步"
+  ]
+}

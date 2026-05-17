@@ -1,0 +1,35 @@
+{
+  "grammar_id": "n1-021",
+  "grammar": "たところで",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "high",
+  "meaning": "即使……也没用……。",
+  "structure": "Vた+ところで",
+  "register": "中性",
+  "usage_notes": "典型用于无益、无效果的假设，后项常是否定结论。",
+  "examples": [
+    {
+      "jp": "今さら悔やんだところで、結果は変わらない。",
+      "zh": "事到如今再后悔，结果也不会改变。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ようが",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Vた+ところで”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「たところで」记成“即使……也没用……”的场景。",
+  "tags": [
+    "high",
+    "judgment_condition",
+    "n1",
+    "无效假设"
+  ]
+}

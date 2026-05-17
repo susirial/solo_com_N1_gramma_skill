@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-097",
+  "grammar": "を禁じ得ない",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "high",
+  "meaning": "禁不住……；不由得……。",
+  "structure": "N+を禁じ得ない",
+  "register": "书面语",
+  "usage_notes": "常接“驚き・怒り・同情”等情绪名词，语气郑重。",
+  "examples": [
+    {
+      "jp": "その知らせを聞き、驚きを禁じ得なかった。",
+      "zh": "听到那个消息，不禁感到震惊。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に足る",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「を禁じ得ない」记成“禁不住……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "high",
+    "n1",
+    "written",
+    "书面",
+    "情感"
+  ]
+}

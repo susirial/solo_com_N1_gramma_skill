@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-128",
+  "grammar": "べくもない",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "无法……；不可能……。",
+  "structure": "V辞书形+べくもない",
+  "register": "强书面语",
+  "usage_notes": "表示从条件上根本无从实现、得知或期待。",
+  "examples": [
+    {
+      "jp": "当時の私には、その真意を知るべくもなかった。",
+      "zh": "当时的我根本无从得知其真实意图。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "まじき",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+べくもない”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「べくもない」记成“无法……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "will_constraint",
+    "written",
+    "不可能"
+  ]
+}

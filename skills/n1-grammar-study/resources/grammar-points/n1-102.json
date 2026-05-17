@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-102",
+  "grammar": "に堪える",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "经得起……；值得……。",
+  "structure": "N/V辞书形+に堪える",
+  "register": "正式书面语",
+  "usage_notes": "既可表“经得住检验”，也可表“值得一看一听”。",
+  "examples": [
+    {
+      "jp": "詳細な検証に堪えるデータが必要だ。",
+      "zh": "需要经得起详细检验的数据。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にたえる",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/V辞书形+に堪える”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に堪える」记成“经得起……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "written",
+    "价值/耐受"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-120",
+  "grammar": "に託けて",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "借口……；托辞……。",
+  "structure": "N/V辞书形+に託けて",
+  "register": "书面语",
+  "usage_notes": "强调把某事当幌子，后项常含批评。",
+  "examples": [
+    {
+      "jp": "出張に託けて、私用を済ませるのは許されない。",
+      "zh": "借出差之名办私事是不被允许的。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にかこつけて",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/V辞书形+に託けて”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に託けて」记成“借口……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "negative_comment",
+    "written",
+    "借口"
+  ]
+}

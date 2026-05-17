@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-098",
+  "grammar": "に足る",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "值得……；足以……。",
+  "structure": "N/辞书形+に足る",
+  "register": "正式书面语",
+  "usage_notes": "用于评价事物具有某种价值、分量或资格。",
+  "examples": [
+    {
+      "jp": "この論文は再検討に足る内容だ。",
+      "zh": "这篇论文有值得重新探讨的内容。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に足りる",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/辞书形+に足る”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に足る」记成“值得……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "written",
+    "价值判断"
+  ]
+}

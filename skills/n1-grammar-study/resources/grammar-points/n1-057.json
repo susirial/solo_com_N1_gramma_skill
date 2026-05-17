@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-057",
+  "grammar": "ばこそ",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "high",
+  "meaning": "正因为……才……。",
+  "structure": "仮定形+ばこそ",
+  "register": "书面语",
+  "usage_notes": "强调前项是后项成立的根本原因，常带感情或评价。",
+  "examples": [
+    {
+      "jp": "信頼していればこそ、厳しい意見も率直に伝えるのだ。",
+      "zh": "正因为信任，才会坦率说出严厉的意见。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ゆえ",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“仮定形+ばこそ”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ばこそ」记成“正因为……才……”的场景。",
+  "tags": [
+    "cause_reason",
+    "high",
+    "n1",
+    "written",
+    "强调原因"
+  ]
+}

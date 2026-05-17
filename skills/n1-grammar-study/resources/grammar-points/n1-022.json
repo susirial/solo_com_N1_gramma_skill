@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-022",
+  "grammar": "ようが",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "不管……也……。",
+  "structure": "意向形+ようが",
+  "register": "书面语",
+  "usage_notes": "强调无论前项行为或情况如何，后项都成立。",
+  "examples": [
+    {
+      "jp": "誰が反対しようが、必要な改革は進める。",
+      "zh": "不管谁反对，必要的改革都要推进。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ようと",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意接意向形，不要误接普通形。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ようが」记成“不管……也……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "意向形",
+    "让步"
+  ]
+}

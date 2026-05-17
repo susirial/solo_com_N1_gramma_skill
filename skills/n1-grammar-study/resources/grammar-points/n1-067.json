@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-067",
+  "grammar": "いかんだ",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "关键在于……；要看……。",
+  "structure": "Nの+いかんだ",
+  "register": "正式书面语",
+  "usage_notes": "表示结果最终取决于某要素，常见于公告、论述。",
+  "examples": [
+    {
+      "jp": "成否は準備のいかんだ。",
+      "zh": "成败关键在于准备如何。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "いかんで",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Nの+いかんだ”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「いかんだ」记成“关键在于……”的场景。",
+  "tags": [
+    "cause_reason",
+    "medium",
+    "n1",
+    "written",
+    "取决于"
+  ]
+}

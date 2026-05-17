@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-074",
+  "grammar": "までのことだ",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "medium",
+  "meaning": "只要……就行；无非就是……。",
+  "structure": "普通形+までのことだ",
+  "register": "中性",
+  "usage_notes": "表示把问题处理方式看得很简单、很直接。",
+  "examples": [
+    {
+      "jp": "理解されないなら、時間をかけて説明するまでのことだ。",
+      "zh": "如果不被理解，那就花时间说明就是了。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "をおいて",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+までのことだ”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「までのことだ」记成“只要……就行”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "range_limit",
+    "应对",
+    "简化判断"
+  ]
+}

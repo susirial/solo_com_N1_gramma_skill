@@ -1,0 +1,41 @@
+{
+  "grammar_id": "n1-003",
+  "grammar": "にたえない",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "high",
+  "meaning": "不堪……，令人无法忍受。",
+  "structure": "V辞书形+にたえない",
+  "register": "书面语",
+  "usage_notes": "多接“見る・聞く”等感官动词，表示内容恶劣到难以承受。",
+  "examples": [
+    {
+      "jp": "その映像は見るにたえないほど痛ましかった。",
+      "zh": "那段影像惨不忍睹。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に堪えない",
+      "difference": "常见平假名写法，核心义与「に堪えない」相同。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+にたえない”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にたえない」记成“不堪……，令人无法忍受”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "high",
+    "n1",
+    "variant",
+    "written",
+    "书面",
+    "评价"
+  ],
+  "variant_of": "n1-101",
+  "spelling_note": "常见平假名写法，核心义与「に堪えない」相同。"
+}

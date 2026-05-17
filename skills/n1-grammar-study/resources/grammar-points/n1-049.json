@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-049",
+  "grammar": "に至って",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "medium",
+  "meaning": "直到……才……；到了……地步。",
+  "structure": "N+に至って",
+  "register": "书面语",
+  "usage_notes": "常表示事情发展到后期才出现认知变化或结果。",
+  "examples": [
+    {
+      "jp": "事態がここに至って、ようやく危機の深刻さが共有された。",
+      "zh": "事态发展到这一步，人们才终于意识到危机的严重性。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に先立ち",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に至って」记成“直到……才……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "time_sequence",
+    "written",
+    "转折",
+    "阶段"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-130",
+  "grammar": "じ",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "不打算……；大概不会……。",
+  "structure": "V辞书形+じ",
+  "register": "文语色彩浓",
+  "usage_notes": "古风否定意志/推量表达，现代多见于文学或固定句式。",
+  "examples": [
+    {
+      "jp": "私は二度とその約束を破るじと心に決めた。",
+      "zh": "我在心里决定再也不违背那个约定。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "まい",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+じ”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「じ」记成“不打算……”的场景。",
+  "tags": [
+    "literary",
+    "medium",
+    "n1",
+    "will_constraint",
+    "否定意志",
+    "文语"
+  ]
+}

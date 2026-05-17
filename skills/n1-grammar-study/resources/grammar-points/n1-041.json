@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-041",
+  "grammar": "ところを",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "medium",
+  "meaning": "在……的时候，却……；劳驾……。",
+  "structure": "普通形/Nの+ところを",
+  "register": "郑重表达常见",
+  "usage_notes": "可表示“在某种不便情形下还……”的歉意、感谢。",
+  "examples": [
+    {
+      "jp": "お忙しいところを、お越しいただきありがとうございます。",
+      "zh": "百忙之中承蒙您前来，非常感谢。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "たが最後",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形/Nの+ところを”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「ところを」记成“在……的时候，却……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "time_sequence",
+    "场面",
+    "礼貌"
+  ]
+}

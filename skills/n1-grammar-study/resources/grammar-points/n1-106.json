@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-106",
+  "grammar": "の至り",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "……之至。",
+  "structure": "N+の至り",
+  "register": "郑重书面语",
+  "usage_notes": "多见于固定郑重表达，如“光栄の至り”“若気の至り”。",
+  "examples": [
+    {
+      "jp": "この賞をいただき、光栄の至りです。",
+      "zh": "能获此奖项，深感荣幸之至。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "極まる",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「の至り」记成“……之至”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "written",
+    "固定表达",
+    "郑重"
+  ]
+}

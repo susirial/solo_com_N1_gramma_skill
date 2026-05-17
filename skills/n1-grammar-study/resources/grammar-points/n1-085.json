@@ -1,0 +1,35 @@
+{
+  "grammar_id": "n1-085",
+  "grammar": "はさておき",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "medium",
+  "meaning": "暂且不谈……。",
+  "structure": "N+はさておき",
+  "register": "中性",
+  "usage_notes": "先把某话题搁置，转入当前更重要的讨论。",
+  "examples": [
+    {
+      "jp": "細かい経緯はさておき、まず再発防止策を考えよう。",
+      "zh": "细节经过先放一边，先来考虑防止再发的对策。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "はともかく",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。"
+  ],
+  "memory_hook": "把「はさておき」记成“暂且不谈……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "range_limit",
+    "话题切换"
+  ]
+}

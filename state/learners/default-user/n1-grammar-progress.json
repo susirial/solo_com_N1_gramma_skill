@@ -1,0 +1,2902 @@
+{
+  "version": "1.0.0",
+  "learner_id": "default-user",
+  "updated_at": "2026-05-17T02:41:31Z",
+  "summary": {
+    "unseen": 152,
+    "learning": 0,
+    "review_due": 0,
+    "mastered": 0,
+    "weak": 0
+  },
+  "grammar_progress": [
+    {
+      "grammar_id": "n1-001",
+      "grammar": "とは限らない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-002",
+      "grammar": "ざるを得ない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "will_constraint",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-003",
+      "grammar": "にたえない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "evaluation_emotion",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-004",
+      "grammar": "ものを",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "negative_comment",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-005",
+      "grammar": "にかたくない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-006",
+      "grammar": "をものともせず",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "comparison_contrast",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-007",
+      "grammar": "とは言えない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-008",
+      "grammar": "わけではない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-009",
+      "grammar": "に相違ない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-010",
+      "grammar": "とはいえ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-011",
+      "grammar": "とはいうものの",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-012",
+      "grammar": "といえども",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-013",
+      "grammar": "にせよ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-014",
+      "grammar": "にせよ〜にせよ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-015",
+      "grammar": "にしろ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-016",
+      "grammar": "にしろ〜にしろ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-017",
+      "grammar": "にしても",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-018",
+      "grammar": "にしたって",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-019",
+      "grammar": "にしたところで",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-020",
+      "grammar": "としたところで",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-021",
+      "grammar": "たところで",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-022",
+      "grammar": "ようが",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-023",
+      "grammar": "ようと",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-024",
+      "grammar": "ようが〜まいが",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-025",
+      "grammar": "うと〜まいと",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-026",
+      "grammar": "ようものなら",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-027",
+      "grammar": "ものなら",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-028",
+      "grammar": "とあれば",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-029",
+      "grammar": "ともなると",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-030",
+      "grammar": "ともなれば",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-031",
+      "grammar": "ならいざしらず",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-032",
+      "grammar": "ならまだしも",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "judgment_condition",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-033",
+      "grammar": "なくして（は）",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "judgment_condition",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-034",
+      "grammar": "や否や",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-035",
+      "grammar": "が早いか",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-036",
+      "grammar": "なり",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-037",
+      "grammar": "そばから",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-038",
+      "grammar": "かたわら",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-039",
+      "grammar": "がてら",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-040",
+      "grammar": "かたがた",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-041",
+      "grammar": "ところを",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-042",
+      "grammar": "たが最後",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-043",
+      "grammar": "が最後",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-044",
+      "grammar": "からというもの",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-045",
+      "grammar": "を皮切りに",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-046",
+      "grammar": "を限りに",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-047",
+      "grammar": "をもって",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-048",
+      "grammar": "に至るまで",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-049",
+      "grammar": "に至って",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-050",
+      "grammar": "に先立ち",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-051",
+      "grammar": "に先立って",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-052",
+      "grammar": "にあたり",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-053",
+      "grammar": "にあたって",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-054",
+      "grammar": "に際して",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "time_sequence",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-055",
+      "grammar": "に際し",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "time_sequence",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-056",
+      "grammar": "とあって",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "cause_reason",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-057",
+      "grammar": "ばこそ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "cause_reason",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-058",
+      "grammar": "ゆえ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "cause_reason",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-059",
+      "grammar": "ゆえに",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-060",
+      "grammar": "こととて",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-061",
+      "grammar": "手前",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "cause_reason",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-062",
+      "grammar": "がため",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-063",
+      "grammar": "がために",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-064",
+      "grammar": "んがため",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-065",
+      "grammar": "んがために",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-066",
+      "grammar": "あっての",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-067",
+      "grammar": "いかんだ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-068",
+      "grammar": "いかんで",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-069",
+      "grammar": "いかんでは",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-070",
+      "grammar": "いかんによらず",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-071",
+      "grammar": "いかんにかかわらず",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "cause_reason",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-072",
+      "grammar": "だに",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "range_limit",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-073",
+      "grammar": "すら",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "range_limit",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-074",
+      "grammar": "までのことだ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "range_limit",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-075",
+      "grammar": "をおいて",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "range_limit",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-076",
+      "grammar": "をおいてほかにない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "range_limit",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-077",
+      "grammar": "ならでは",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "range_limit",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-078",
+      "grammar": "ならではの",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "range_limit",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-079",
+      "grammar": "にとどまらず",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "range_limit",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-080",
+      "grammar": "といったところだ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "range_limit",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-081",
+      "grammar": "といったところで",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "range_limit",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-082",
+      "grammar": "ないまでも",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "range_limit",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-083",
+      "grammar": "はもとより",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "range_limit",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-084",
+      "grammar": "はおろか",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "range_limit",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-085",
+      "grammar": "はさておき",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "range_limit",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-086",
+      "grammar": "はともかく",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "range_limit",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-087",
+      "grammar": "は別として",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "range_limit",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-088",
+      "grammar": "にひきかえ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "comparison_contrast",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-089",
+      "grammar": "にもまして",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "comparison_contrast",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-090",
+      "grammar": "もさることながら",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "comparison_contrast",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-091",
+      "grammar": "をよそに",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "comparison_contrast",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-092",
+      "grammar": "をしりめに",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "comparison_contrast",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-093",
+      "grammar": "ながらも",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "comparison_contrast",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-094",
+      "grammar": "ものの",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "comparison_contrast",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-095",
+      "grammar": "と思いきや",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "comparison_contrast",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-096",
+      "grammar": "てやまない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "evaluation_emotion",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-097",
+      "grammar": "を禁じ得ない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "evaluation_emotion",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-098",
+      "grammar": "に足る",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-099",
+      "grammar": "に足りる",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-100",
+      "grammar": "にたる",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-101",
+      "grammar": "に堪えない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-102",
+      "grammar": "に堪える",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-103",
+      "grammar": "にたえる",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-104",
+      "grammar": "に難くない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "evaluation_emotion",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-105",
+      "grammar": "の極み",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-106",
+      "grammar": "の至り",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-107",
+      "grammar": "極まる",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-108",
+      "grammar": "極まりない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "evaluation_emotion",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-109",
+      "grammar": "んばかりだ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-110",
+      "grammar": "んばかりに",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-111",
+      "grammar": "んばかりの",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "evaluation_emotion",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-112",
+      "grammar": "ではあるまいし",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "negative_comment",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-113",
+      "grammar": "きらいがある",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "negative_comment",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-114",
+      "grammar": "始末だ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "negative_comment",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-115",
+      "grammar": "ときたら",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-116",
+      "grammar": "ごとき",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-117",
+      "grammar": "ごとく",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-118",
+      "grammar": "ごとし",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-119",
+      "grammar": "にかまけて",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-120",
+      "grammar": "に託けて",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-121",
+      "grammar": "にかこつけて",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-122",
+      "grammar": "まみれ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-123",
+      "grammar": "ずくめ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "negative_comment",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-124",
+      "grammar": "べく",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "will_constraint",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-125",
+      "grammar": "べくして",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-126",
+      "grammar": "べからず",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-127",
+      "grammar": "べからざる",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-128",
+      "grammar": "べくもない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-129",
+      "grammar": "まじき",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-130",
+      "grammar": "じ",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-131",
+      "grammar": "まい",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-132",
+      "grammar": "まいと",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-133",
+      "grammar": "ではすまない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "will_constraint",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-134",
+      "grammar": "ずにはすまない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "will_constraint",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-135",
+      "grammar": "ないではすまない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-136",
+      "grammar": "ずにはおかない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "will_constraint",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-137",
+      "grammar": "ないではおかない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-138",
+      "grammar": "あたわない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-139",
+      "grammar": "かねる",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "will_constraint",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-140",
+      "grammar": "かねない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "will_constraint",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-141",
+      "grammar": "をも辞さない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-142",
+      "grammar": "を余儀なくされる",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "will_constraint",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-143",
+      "grammar": "を余儀なくさせる",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "will_constraint",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-144",
+      "grammar": "に即して",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "basis_context",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-145",
+      "grammar": "に即しては",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "basis_context",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-146",
+      "grammar": "に則して",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "basis_context",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-147",
+      "grammar": "に則って",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "basis_context",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-148",
+      "grammar": "に照らして",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "basis_context",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-149",
+      "grammar": "にあって",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "basis_context",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-150",
+      "grammar": "にあっても",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "basis_context",
+        "medium"
+      ]
+    },
+    {
+      "grammar_id": "n1-151",
+      "grammar": "を踏まえて",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "优先纳入首轮高价值 N1 语法学习。",
+      "tags": [
+        "basis_context",
+        "high"
+      ]
+    },
+    {
+      "grammar_id": "n1-152",
+      "grammar": "を前提に",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "basis_context",
+        "medium"
+      ]
+    }
+  ]
+}

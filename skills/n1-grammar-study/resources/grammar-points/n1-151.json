@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-151",
+  "grammar": "を踏まえて",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "high",
+  "meaning": "基于……；在充分考虑……之后。",
+  "structure": "N+を踏まえて",
+  "register": "书面/商务常用",
+  "usage_notes": "强调不是凭空判断，而是吸收了前项信息。",
+  "examples": [
+    {
+      "jp": "前回の反省を踏まえて、計画を修正した。",
+      "zh": "基于上次的反思，修正了计划。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "を前提に",
+      "difference": "同属依据・场面・标准类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「を踏まえて」记成“基于……”的场景。",
+  "tags": [
+    "basis_context",
+    "high",
+    "n1",
+    "written",
+    "依据",
+    "反映前提"
+  ]
+}

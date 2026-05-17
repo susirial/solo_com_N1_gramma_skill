@@ -1,0 +1,35 @@
+{
+  "grammar_id": "n1-133",
+  "grammar": "ではすまない",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "high",
+  "meaning": "光……可不行；不能只靠……了事。",
+  "structure": "N/普通形+ではすまない",
+  "register": "中性",
+  "usage_notes": "表示问题严重到不能用简单方式收场。",
+  "examples": [
+    {
+      "jp": "個人情報の流出は、謝罪だけではすまない。",
+      "zh": "个人信息泄露不是光道歉就能了事的。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ずにはすまない",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+ではすまない”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「ではすまない」记成“光……可不行”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "will_constraint",
+    "不能了事"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-068",
+  "grammar": "いかんで",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "根据……而……。",
+  "structure": "N+いかんで",
+  "register": "正式书面语",
+  "usage_notes": "表示“视情况而定”，后项常为应对措施。",
+  "examples": [
+    {
+      "jp": "状況いかんで、計画を見直す。",
+      "zh": "根据情况重新审视计划。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "いかんでは",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「いかんで」记成“根据……而……”的场景。",
+  "tags": [
+    "cause_reason",
+    "medium",
+    "n1",
+    "written",
+    "条件依赖"
+  ]
+}

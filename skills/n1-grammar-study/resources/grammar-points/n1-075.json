@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-075",
+  "grammar": "をおいて",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "medium",
+  "meaning": "除……之外；姑且不谈……。",
+  "structure": "N+をおいて",
+  "register": "正式书面语",
+  "usage_notes": "常用于排除其他候选，突出唯一性。",
+  "examples": [
+    {
+      "jp": "彼をおいて、この役を任せられる人はいない。",
+      "zh": "除了他以外，没有人能担此重任。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "をおいてほかにない",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「をおいて」记成“除……之外”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "range_limit",
+    "written",
+    "唯一",
+    "排除"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-105",
+  "grammar": "の極み",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "极其……；……到了极点。",
+  "structure": "N+の極み",
+  "register": "郑重书面语",
+  "usage_notes": "常用于评价非常强烈的情绪、失态、遗憾等。",
+  "examples": [
+    {
+      "jp": "このような失礼を重ねたことは、遺憾の極みです。",
+      "zh": "一再有这样的失礼行为，实在令人遗憾至极。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "の至り",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「の極み」记成“极其……”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "written",
+    "极致评价"
+  ]
+}

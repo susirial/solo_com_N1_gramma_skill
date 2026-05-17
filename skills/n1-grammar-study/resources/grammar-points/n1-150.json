@@ -1,0 +1,41 @@
+{
+  "grammar_id": "n1-150",
+  "grammar": "にあっても",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "medium",
+  "meaning": "即使在……情况下也……。",
+  "structure": "N+にあっても",
+  "register": "正式书面语",
+  "usage_notes": "在「にあって」基础上加入让步色彩。",
+  "examples": [
+    {
+      "jp": "困難な状況にあっても、基本姿勢は崩してはならない。",
+      "zh": "即使处于困难局面，也不能动摇基本立场。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にあって",
+      "difference": "在「にあって」基础上加入让步义。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にあっても」记成“即使在……情况下也……”的场景。",
+  "tags": [
+    "basis_context",
+    "medium",
+    "n1",
+    "variant",
+    "written",
+    "场面",
+    "让步"
+  ],
+  "variant_of": "n1-149",
+  "spelling_note": "在「にあって」基础上加入让步义。"
+}

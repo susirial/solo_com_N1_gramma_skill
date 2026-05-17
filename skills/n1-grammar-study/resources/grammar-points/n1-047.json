@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-047",
+  "grammar": "をもって",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "以……为截止时间；于……。",
+  "structure": "N+をもって",
+  "register": "郑重书面语",
+  "usage_notes": "在时间表达中常见于公告、通知，语气正式。",
+  "examples": [
+    {
+      "jp": "来月末をもって退職する予定です。",
+      "zh": "计划于下月底离职。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に至るまで",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「をもって」记成“以……为截止时间”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "时间点",
+    "正式"
+  ]
+}

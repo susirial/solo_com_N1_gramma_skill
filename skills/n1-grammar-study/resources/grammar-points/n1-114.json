@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-114",
+  "grammar": "始末だ",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "high",
+  "meaning": "落得……地步；竟然……。",
+  "structure": "普通形+始末だ",
+  "register": "口语/书面均可",
+  "usage_notes": "多用于令人失望、狼狈或糟糕的结果。",
+  "examples": [
+    {
+      "jp": "注意された直後にまた遅刻する始末だ。",
+      "zh": "刚被提醒完，结果又迟到了。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ときたら",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+始末だ”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「始末だ」记成“落得……地步”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "negative_comment",
+    "spoken",
+    "written",
+    "坏结果"
+  ]
+}

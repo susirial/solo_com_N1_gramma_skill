@@ -1,0 +1,39 @@
+{
+  "grammar_id": "n1-129",
+  "grammar": "まじき",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "不该……的；不相称的。",
+  "structure": "V辞书形+まじき+N",
+  "register": "文语书面语",
+  "usage_notes": "常用于身份、立场不相称的严厉批评。",
+  "examples": [
+    {
+      "jp": "公務員にあるまじき発言として問題視された。",
+      "zh": "这番发言因不符合公务员身份而受到批评。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "じ",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+まじき+N”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「まじき」记成“不该……的”的场景。",
+  "tags": [
+    "literary",
+    "medium",
+    "n1",
+    "will_constraint",
+    "written",
+    "批评",
+    "文语"
+  ]
+}

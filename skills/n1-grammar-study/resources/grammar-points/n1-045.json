@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-045",
+  "grammar": "を皮切りに",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "high",
+  "meaning": "以……为开端。",
+  "structure": "N+を皮切りに",
+  "register": "书面语",
+  "usage_notes": "表示某系列活动、变化从某一点开始展开。",
+  "examples": [
+    {
+      "jp": "東京公演を皮切りに、全国ツアーが始まる。",
+      "zh": "以东京公演为开端，全国巡演即将开始。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "を限りに",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「を皮切りに」记成“以……为开端”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "time_sequence",
+    "written",
+    "展开",
+    "起点"
+  ]
+}

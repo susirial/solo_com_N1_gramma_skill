@@ -1,0 +1,137 @@
+{
+  "version": "1.0.0",
+  "learner_id": "default-user",
+  "updated_at": "2026-05-17T12:00:00Z",
+  "summary": {
+    "unseen": 2,
+    "learning": 1,
+    "review_due": 1,
+    "mastered": 1,
+    "weak": 1
+  },
+  "grammar_progress": [
+    {
+      "grammar_id": "n1-001",
+      "grammar": "とは限らない",
+      "status": "review_due",
+      "first_studied_at": "2026-05-10T09:00:00Z",
+      "last_studied_at": "2026-05-15T09:30:00Z",
+      "review_due_at": "2026-05-18T09:00:00Z",
+      "study_count": 2,
+      "mastery_score": 62,
+      "confusions": [
+        "とは言えない",
+        "わけではない"
+      ],
+      "last_mode": "review",
+      "last_summary": "能理解基本含义，但在和否定判断类语法辨析时仍会犹豫。",
+      "weak_reason": null,
+      "next_action": "安排一次和类似否定推断句型的辨析复习。",
+      "tags": [
+        "written",
+        "judgment"
+      ]
+    },
+    {
+      "grammar_id": "n1-002",
+      "grammar": "ざるを得ない",
+      "status": "mastered",
+      "first_studied_at": "2026-05-05T10:00:00Z",
+      "last_studied_at": "2026-05-14T08:00:00Z",
+      "review_due_at": "2026-05-28T08:00:00Z",
+      "study_count": 3,
+      "mastery_score": 88,
+      "confusions": [
+        "ないわけにはいかない"
+      ],
+      "last_mode": "review",
+      "last_summary": "能够区分被迫性与义务性表达。",
+      "weak_reason": null,
+      "next_action": "低频复习，后续与义务类表达做横向对比。",
+      "tags": [
+        "written",
+        "constraint"
+      ]
+    },
+    {
+      "grammar_id": "n1-003",
+      "grammar": "にたえない",
+      "status": "weak",
+      "first_studied_at": "2026-05-12T11:00:00Z",
+      "last_studied_at": "2026-05-16T11:20:00Z",
+      "review_due_at": "2026-05-17T18:00:00Z",
+      "study_count": 2,
+      "mastery_score": 40,
+      "confusions": [
+        "にたえかねる"
+      ],
+      "last_mode": "distinction",
+      "last_summary": "对赞赏和无法忍受两类意义的分化仍不稳定。",
+      "weak_reason": "易把褒义评价与忍耐极限表达混为一谈。",
+      "next_action": "优先做最小对比例句辨析并复述差别。",
+      "tags": [
+        "distinction",
+        "emotion"
+      ]
+    },
+    {
+      "grammar_id": "n1-004",
+      "grammar": "ものを",
+      "status": "learning",
+      "first_studied_at": "2026-05-17T07:00:00Z",
+      "last_studied_at": "2026-05-17T07:00:00Z",
+      "review_due_at": "2026-05-18T07:00:00Z",
+      "study_count": 1,
+      "mastery_score": 35,
+      "confusions": [
+        "のに"
+      ],
+      "last_mode": "new_study",
+      "last_summary": "刚完成首轮讲解，知道带有不满或责备语气。",
+      "weak_reason": null,
+      "next_action": "明天用和 `のに` 的辨析题做一次回顾。",
+      "tags": [
+        "spoken",
+        "complaint"
+      ]
+    },
+    {
+      "grammar_id": "n1-005",
+      "grammar": "にかたくない",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为下一轮新学语法。",
+      "tags": [
+        "written",
+        "inference"
+      ]
+    },
+    {
+      "grammar_id": "n1-006",
+      "grammar": "をものともせず",
+      "status": "unseen",
+      "first_studied_at": null,
+      "last_studied_at": null,
+      "review_due_at": null,
+      "study_count": 0,
+      "mastery_score": 0,
+      "confusions": [],
+      "last_mode": "unknown",
+      "last_summary": null,
+      "weak_reason": null,
+      "next_action": "可作为高强度书面表达类新学语法。",
+      "tags": [
+        "written",
+        "adversity"
+      ]
+    }
+  ]
+}

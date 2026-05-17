@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-109",
+  "grammar": "んばかりだ",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "几乎要……似的。",
+  "structure": "Vない形/辞书形+んばかりだ",
+  "register": "书面语",
+  "usage_notes": "强调状态接近某动作爆发，常带夸张描写。",
+  "examples": [
+    {
+      "jp": "観客は息をのむんばかりだ。",
+      "zh": "观众简直像要屏住呼吸一样。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "んばかりに",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Vない形/辞书形+んばかりだ”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「んばかりだ」记成“几乎要……似的”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "written",
+    "夸张"
+  ]
+}

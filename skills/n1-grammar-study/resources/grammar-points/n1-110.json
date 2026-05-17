@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-110",
+  "grammar": "んばかりに",
+  "category": {
+    "key": "evaluation_emotion",
+    "label": "评价・情感"
+  },
+  "priority": "medium",
+  "meaning": "几乎要……似地。",
+  "structure": "Vない形/辞书形+んばかりに",
+  "register": "书面语",
+  "usage_notes": "作状语使用，修饰后项动作状态。",
+  "examples": [
+    {
+      "jp": "今にも泣き出さんばかりに、彼女は唇をかんだ。",
+      "zh": "她咬着嘴唇，几乎就要哭出来似的。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "んばかりの",
+      "difference": "同属评价・情感类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Vない形/辞书形+んばかりに”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「んばかりに」记成“几乎要……似地”的场景。",
+  "tags": [
+    "evaluation_emotion",
+    "medium",
+    "n1",
+    "written",
+    "夸张"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-144",
+  "grammar": "に即して",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "medium",
+  "meaning": "按照……实际情况；根据……。",
+  "structure": "N+に即して",
+  "register": "正式书面语",
+  "usage_notes": "强调贴合现实、现场、实情，而非抽象原则。",
+  "examples": [
+    {
+      "jp": "現場の実情に即して、運用ルールを見直すべきだ。",
+      "zh": "应该根据现场实际情况重新审视运用规则。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に即しては",
+      "difference": "同属依据・场面・标准类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に即して」记成“按照……实际情况”的场景。",
+  "tags": [
+    "basis_context",
+    "medium",
+    "n1",
+    "written",
+    "依据",
+    "实情"
+  ]
+}

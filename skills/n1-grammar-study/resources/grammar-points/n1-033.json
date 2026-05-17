@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-033",
+  "grammar": "なくして（は）",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "没有……就没有……。",
+  "structure": "Nなくして(は)",
+  "register": "正式书面语",
+  "usage_notes": "强调前项是后项成立不可缺少的前提。",
+  "examples": [
+    {
+      "jp": "努力なくして成功はない。",
+      "zh": "没有努力就没有成功。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "とは限らない",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“Nなくして(は)”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「なくして（は）」记成“没有……就没有……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "书面",
+    "必要条件"
+  ]
+}

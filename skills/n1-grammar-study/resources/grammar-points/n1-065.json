@@ -1,0 +1,42 @@
+{
+  "grammar_id": "n1-065",
+  "grammar": "んがために",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "为了……。",
+  "structure": "未然形+んがために",
+  "register": "文语书面语",
+  "usage_notes": "是「んがため」的展开型，语义相同。",
+  "examples": [
+    {
+      "jp": "勝たんがために、手段を選ばない姿勢は支持されない。",
+      "zh": "为了取胜而不择手段的做法并不被支持。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "んがため",
+      "difference": "与「んがため」同义，书面形式更完整。"
+    }
+  ],
+  "common_mistakes": [
+    "注意使用未然形接续，サ变动词多用「せ」系列。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「んがために」记成“为了……”的场景。",
+  "tags": [
+    "cause_reason",
+    "literary",
+    "medium",
+    "n1",
+    "variant",
+    "written",
+    "文语",
+    "目的"
+  ],
+  "variant_of": "n1-064",
+  "spelling_note": "与「んがため」同义，书面形式更完整。"
+}

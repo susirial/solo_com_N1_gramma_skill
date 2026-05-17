@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-015",
+  "grammar": "にしろ",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "high",
+  "meaning": "即使……也……。",
+  "structure": "N/普通形+にしろ",
+  "register": "中性，略口语于「にせよ」",
+  "usage_notes": "语义与「にせよ」接近，但整体更自然。",
+  "examples": [
+    {
+      "jp": "冗談にしろ、言っていいことと悪いことがある。",
+      "zh": "就算是玩笑，也有该说和不该说的话。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にしろ〜にしろ",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+にしろ”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「にしろ」记成“即使……也……”的场景。",
+  "tags": [
+    "high",
+    "judgment_condition",
+    "n1",
+    "spoken",
+    "让步"
+  ]
+}

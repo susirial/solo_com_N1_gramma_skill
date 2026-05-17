@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-119",
+  "grammar": "にかまけて",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "忙于……而忽略其他。",
+  "structure": "N+にかまけて",
+  "register": "中性偏口语",
+  "usage_notes": "前项多为占用精力的事情，后项多为疏忽。",
+  "examples": [
+    {
+      "jp": "仕事にかまけて、家族への連絡を怠っていた。",
+      "zh": "忙于工作，疏于和家人联系。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "に託けて",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。"
+  ],
+  "memory_hook": "把「にかまけて」记成“忙于……而忽略其他”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "negative_comment",
+    "spoken",
+    "疏忽"
+  ]
+}

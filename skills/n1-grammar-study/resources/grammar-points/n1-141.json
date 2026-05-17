@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-141",
+  "grammar": "をも辞さない",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "连……也不惜。",
+  "structure": "N+をも辞さない",
+  "register": "书面语",
+  "usage_notes": "表示为达目的愿承担相当代价或风险。",
+  "examples": [
+    {
+      "jp": "彼は目的のためには危険をも辞さない覚悟を示した。",
+      "zh": "他表现出为了目的不惜冒险的觉悟。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "を余儀なくされる",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「をも辞さない」记成“连……也不惜”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "will_constraint",
+    "written",
+    "代价",
+    "决心"
+  ]
+}

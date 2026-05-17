@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-138",
+  "grammar": "あたわない",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "medium",
+  "meaning": "不能……；无法……。",
+  "structure": "V辞书形+あたわない",
+  "register": "正式书面语",
+  "usage_notes": "多见于通知、致辞、书面陈述，表示能力或条件上做不到。",
+  "examples": [
+    {
+      "jp": "多忙のため、式典に出席しあたわない。",
+      "zh": "由于事务繁忙，无法出席典礼。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "かねる",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“V辞书形+あたわない”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「あたわない」记成“不能……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "will_constraint",
+    "written",
+    "不能",
+    "书面"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-052",
+  "grammar": "にあたり",
+  "category": {
+    "key": "time_sequence",
+    "label": "时间・先后・同时"
+  },
+  "priority": "medium",
+  "meaning": "值此……之际。",
+  "structure": "N+にあたり",
+  "register": "正式书面语",
+  "usage_notes": "多用于就任、开业、毕业等重要节点。",
+  "examples": [
+    {
+      "jp": "就任にあたり、一言ご挨拶申し上げます。",
+      "zh": "值此就任之际，请允许我致以简短问候。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にあたって",
+      "difference": "同属时间・先后・同时类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「にあたり」记成“值此……之际”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "time_sequence",
+    "written",
+    "场合",
+    "正式"
+  ]
+}

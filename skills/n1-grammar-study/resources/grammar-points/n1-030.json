@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-030",
+  "grammar": "ともなれば",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "一到……阶段，就会……。",
+  "structure": "N+ともなれば",
+  "register": "书面语",
+  "usage_notes": "与「ともなると」近义，常见于较正式论述。",
+  "examples": [
+    {
+      "jp": "責任者ともなれば、結果に最後まで責任を負うべきだ。",
+      "zh": "一旦成了负责人，就该对结果负责到底。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ならいざしらず",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ともなれば」记成“一到……阶段，就会……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "written",
+    "阶段变化"
+  ]
+}

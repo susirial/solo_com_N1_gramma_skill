@@ -1,0 +1,39 @@
+{
+  "grammar_id": "n1-062",
+  "grammar": "がため",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "因为……；为了……。",
+  "structure": "N/普通形+がため",
+  "register": "文语书面语",
+  "usage_notes": "可表原因，也可表目的；整体文体较旧。",
+  "examples": [
+    {
+      "jp": "名誉がため、彼は無理な勝負に出た。",
+      "zh": "为了名誉，他做出了勉强的冒险。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "がために",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+がため”接续使用，不要只按中文直译机械替换。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「がため」记成“因为……”的场景。",
+  "tags": [
+    "cause_reason",
+    "literary",
+    "medium",
+    "n1",
+    "written",
+    "原因/目的",
+    "文语"
+  ]
+}

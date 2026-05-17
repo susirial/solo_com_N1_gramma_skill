@@ -1,0 +1,35 @@
+{
+  "grammar_id": "n1-123",
+  "grammar": "ずくめ",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "清一色……；尽是……。",
+  "structure": "N+ずくめ",
+  "register": "中性",
+  "usage_notes": "可表“全是某种状态/颜色/好事”，不一定负面。",
+  "examples": [
+    {
+      "jp": "今日は朝からいいことずくめだ。",
+      "zh": "今天从早上起就尽是好事。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ものを",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。"
+  ],
+  "memory_hook": "把「ずくめ」记成“清一色……”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "negative_comment",
+    "整体倾向"
+  ]
+}

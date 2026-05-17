@@ -1,0 +1,39 @@
+{
+  "grammar_id": "n1-064",
+  "grammar": "んがため",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "为了……。",
+  "structure": "未然形+んがため",
+  "register": "文语书面语",
+  "usage_notes": "表示强烈目的，常见于论述或文学色彩表达。",
+  "examples": [
+    {
+      "jp": "真相を明らかにせんがため、記者は現地に向かった。",
+      "zh": "为了查明真相，记者前往现场。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "んがために",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意使用未然形接续，サ变动词多用「せ」系列。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「んがため」记成“为了……”的场景。",
+  "tags": [
+    "cause_reason",
+    "literary",
+    "medium",
+    "n1",
+    "written",
+    "文语",
+    "目的"
+  ]
+}

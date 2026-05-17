@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-061",
+  "grammar": "手前",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "high",
+  "meaning": "考虑到自己的立场/先前说法，不得不……。",
+  "structure": "普通形+手前",
+  "register": "口语/书面均可",
+  "usage_notes": "强调顾及面子、身份、承诺，所以不能轻易改变。",
+  "examples": [
+    {
+      "jp": "皆の前で引き受けると言った手前、途中で投げ出すわけにはいかない。",
+      "zh": "既然当着大家的面说了要做，就不能半途而废。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "がため",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“普通形+手前”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「手前」记成“考虑到自己的立场/先前说法，不得不……”的场景。",
+  "tags": [
+    "cause_reason",
+    "high",
+    "n1",
+    "spoken",
+    "written",
+    "立场",
+    "顾虑"
+  ]
+}

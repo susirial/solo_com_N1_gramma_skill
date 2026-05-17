@@ -1,0 +1,35 @@
+{
+  "grammar_id": "n1-140",
+  "grammar": "かねない",
+  "category": {
+    "key": "will_constraint",
+    "label": "意志・限制・不可避免"
+  },
+  "priority": "high",
+  "meaning": "有可能……；很可能……。",
+  "structure": "ます形+かねない",
+  "register": "中性",
+  "usage_notes": "多接不良结果，表示危险倾向。",
+  "examples": [
+    {
+      "jp": "小さな油断が重大事故につながりかねない。",
+      "zh": "一点点疏忽都有可能酿成重大事故。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "をも辞さない",
+      "difference": "同属意志・限制・不可避免类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“ます形+かねない”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「かねない」记成“有可能……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "will_constraint",
+    "风险"
+  ]
+}

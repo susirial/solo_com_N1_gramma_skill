@@ -1,0 +1,35 @@
+{
+  "grammar_id": "n1-032",
+  "grammar": "ならまだしも",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "high",
+  "meaning": "如果是……还说得过去；可……就太……。",
+  "structure": "N/普通形+ならまだしも",
+  "register": "中性",
+  "usage_notes": "用于把“还能接受的程度”和“不能接受的程度”对照起来。",
+  "examples": [
+    {
+      "jp": "一度の失敗ならまだしも、同じミスを三回も繰り返すのは問題だ。",
+      "zh": "一次失败还说得过去，同样的错误连犯三次就有问题了。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "なくして（は）",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“N/普通形+ならまだしも”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「ならまだしも」记成“如果是……还说得过去”的场景。",
+  "tags": [
+    "high",
+    "judgment_condition",
+    "n1",
+    "程度对照"
+  ]
+}

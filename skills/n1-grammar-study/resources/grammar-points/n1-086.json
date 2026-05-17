@@ -1,0 +1,35 @@
+{
+  "grammar_id": "n1-086",
+  "grammar": "はともかく",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "high",
+  "meaning": "姑且不论……；不管结果怎样……。",
+  "structure": "N+はともかく",
+  "register": "中性",
+  "usage_notes": "可表示暂不评价某项，也可表示先不谈结果。",
+  "examples": [
+    {
+      "jp": "結果はともかく、準備に全力を尽くすべきだ。",
+      "zh": "结果先不说，准备工作应该全力以赴。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "は別として",
+      "difference": "同属范围・限定类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。"
+  ],
+  "memory_hook": "把「はともかく」记成“姑且不论……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "range_limit",
+    "搁置评价"
+  ]
+}

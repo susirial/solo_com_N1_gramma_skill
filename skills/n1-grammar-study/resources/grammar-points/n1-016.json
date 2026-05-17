@@ -1,0 +1,36 @@
+{
+  "grammar_id": "n1-016",
+  "grammar": "にしろ〜にしろ",
+  "category": {
+    "key": "judgment_condition",
+    "label": "判断・条件・让步"
+  },
+  "priority": "medium",
+  "meaning": "无论是……还是……。",
+  "structure": "AにしろBにしろ",
+  "register": "中性",
+  "usage_notes": "用法与「にせよ〜にせよ」近似，语气略自然。",
+  "examples": [
+    {
+      "jp": "行くにしろ行かないにしろ、早めに返事をください。",
+      "zh": "无论去还是不去，请早点回复。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にしても",
+      "difference": "同属判断・条件・让步类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "注意按“AにしろBにしろ”接续使用，不要只按中文直译机械替换。"
+  ],
+  "memory_hook": "把「にしろ〜にしろ」记成“无论是……还是……”的场景。",
+  "tags": [
+    "judgment_condition",
+    "medium",
+    "n1",
+    "并列",
+    "选择"
+  ]
+}

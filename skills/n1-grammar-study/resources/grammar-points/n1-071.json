@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-071",
+  "grammar": "いかんにかかわらず",
+  "category": {
+    "key": "cause_reason",
+    "label": "原因・理由"
+  },
+  "priority": "medium",
+  "meaning": "不论……如何。",
+  "structure": "N+いかんにかかわらず",
+  "register": "正式书面语",
+  "usage_notes": "与「いかんによらず」近义，常见于招聘、规章说明。",
+  "examples": [
+    {
+      "jp": "経験のいかんにかかわらず、応募可能です。",
+      "zh": "无论经验如何，都可以报名。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "とあって",
+      "difference": "同属原因・理由类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「いかんにかかわらず」记成“不论……如何”的场景。",
+  "tags": [
+    "cause_reason",
+    "medium",
+    "n1",
+    "written",
+    "无关条件"
+  ]
+}

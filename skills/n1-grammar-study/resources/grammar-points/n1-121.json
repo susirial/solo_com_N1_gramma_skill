@@ -1,0 +1,37 @@
+{
+  "grammar_id": "n1-121",
+  "grammar": "にかこつけて",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "拿……当借口。",
+  "structure": "N+にかこつけて",
+  "register": "书面/口语均可",
+  "usage_notes": "与「に託けて」近义，但口气更自然。",
+  "examples": [
+    {
+      "jp": "景気の悪化にかこつけて、必要な説明まで省くべきではない。",
+      "zh": "不能借经济不景气之名，连必要说明都省掉。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "まみれ",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。"
+  ],
+  "memory_hook": "把「にかこつけて」记成“拿……当借口”的场景。",
+  "tags": [
+    "medium",
+    "n1",
+    "negative_comment",
+    "spoken",
+    "written",
+    "借口"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "grammar_id": "n1-118",
+  "grammar": "ごとし",
+  "category": {
+    "key": "negative_comment",
+    "label": "批评・负面评价"
+  },
+  "priority": "medium",
+  "meaning": "如同……。",
+  "structure": "N+ごとし",
+  "register": "文语书面语",
+  "usage_notes": "终止形表达，常见于格言、古风论述。",
+  "examples": [
+    {
+      "jp": "人生は旅のごとし、と古人は述べた。",
+      "zh": "古人说，人生如旅。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にかまけて",
+      "difference": "同属批评・负面评价类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ごとし」记成“如同……”的场景。",
+  "tags": [
+    "literary",
+    "medium",
+    "n1",
+    "negative_comment",
+    "written",
+    "文语",
+    "比喻"
+  ]
+}

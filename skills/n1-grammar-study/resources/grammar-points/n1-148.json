@@ -1,0 +1,38 @@
+{
+  "grammar_id": "n1-148",
+  "grammar": "に照らして",
+  "category": {
+    "key": "basis_context",
+    "label": "依据・场面・标准"
+  },
+  "priority": "medium",
+  "meaning": "从……来看；参照……。",
+  "structure": "N+に照らして",
+  "register": "正式书面语",
+  "usage_notes": "把某标准、事实、原则当作判断依据。",
+  "examples": [
+    {
+      "jp": "これまでの判例に照らしても、その判断は妥当だ。",
+      "zh": "即使参照以往判例，这一判断也属妥当。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "にあって",
+      "difference": "同属依据・场面・标准类，辨析时重点看语义重心、接续限制和语体差异。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「に照らして」记成“从……来看”的场景。",
+  "tags": [
+    "basis_context",
+    "medium",
+    "n1",
+    "written",
+    "依据",
+    "判断"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "grammar_id": "n1-078",
+  "grammar": "ならではの",
+  "category": {
+    "key": "range_limit",
+    "label": "范围・限定"
+  },
+  "priority": "high",
+  "meaning": "……所独有的……。",
+  "structure": "N+ならではの+N",
+  "register": "中性偏书面",
+  "usage_notes": "是「ならでは」的连体修饰用法。",
+  "examples": [
+    {
+      "jp": "老舗ならではの落ち着いた雰囲気がある。",
+      "zh": "有着老店才有的沉稳氛围。"
+    }
+  ],
+  "confusions": [
+    {
+      "with": "ならでは",
+      "difference": "连体修饰形式，常直接修饰名词。"
+    }
+  ],
+  "common_mistakes": [
+    "多接名词性成分，不要机械接完整句。",
+    "多用于书面或正式场合，口语里直接套用会显得过硬。"
+  ],
+  "memory_hook": "把「ならではの」记成“……所独有的……”的场景。",
+  "tags": [
+    "high",
+    "n1",
+    "range_limit",
+    "variant",
+    "written",
+    "独特性"
+  ],
+  "variant_of": "n1-077",
+  "spelling_note": "连体修饰形式，常直接修饰名词。"
+}
